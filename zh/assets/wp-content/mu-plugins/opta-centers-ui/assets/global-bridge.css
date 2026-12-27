@@ -1,0 +1,17 @@
+/* Replace only the verified shared chrome; preserve old page bodies and modals. */
+body.otc-enabled #page > .op-topbar,
+body.otc-enabled #page > .op-header,
+body.otc-enabled #page > .op-footer { display:none !important; }
+/* Preserve the native homepage's desktop hero footprint when shared chrome
+   becomes shorter. The original template and its internal layout stay intact. */
+@media (min-width:992px) {
+  body.home.otc-enabled .op-hero.op-hero--soccertips-home.op-hero--editorial {
+    min-height:calc(100svh - var(--otc-legacy-header-offset,var(--op-hero-header-offset,150px))) !important;
+  }
+}
+/* Make room for the measured mobile navigation without changing page bodies. */
+@media (max-width:1023px) {
+  body.otc-enabled.otc-has-bottom-navigation .op-site .op-floating-contact {
+    bottom:calc(var(--otc-bottom-nav-height,64px) + 18px) !important;
+  }
+}

@@ -1,0 +1,114 @@
+/* Standalone page overrides for the shared homepage pricing cards. */
+body #page:has(> #content > .op-pricing-page),
+body #page > #content:has(> .op-pricing-page),
+body #content > .op-pricing-page.op-pricing-reference {
+  min-height: 0;
+}
+
+body #content > .op-pricing-page.op-pricing-reference {
+  --op-pricing-mint: #46fdae;
+  --op-pricing-accent-gradient: linear-gradient(to right bottom, var(--op-pricing-mint), #c6fb4b);
+  --op-pricing-heading-gradient: linear-gradient(to right, var(--op-pricing-mint), #c6f135);
+  padding: 64px 0 40px !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.01) 0 36%, transparent 36% 66%, rgba(255,255,255,.008) 66%), #0b141f !important;
+}
+
+body #content > .op-pricing-page.op-pricing-reference > .op-container {
+  width: min(1370px, calc(100% - 30px)) !important;
+  max-width: 1370px !important;
+  padding: 0 !important;
+}
+
+body #content .op-pricing-page.op-pricing-reference .op-plan-heading h1 {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  color: var(--op-pricing-mint);
+  font-family: Saira, sans-serif;
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 800;
+  overflow-wrap: anywhere;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+@supports (background-clip: text) {
+  body #content .op-pricing-page.op-pricing-reference .op-plan-heading h1 {
+    background-image: var(--op-pricing-heading-gradient);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+body #content .op-pricing-page.op-pricing-reference .op-plan-intro {
+  max-width: none;
+  margin: 12px 0 28px;
+}
+
+body #content .op-pricing-page.op-pricing-reference .op-plan-intro,
+body #content .op-pricing-page.op-pricing-reference .op-plan-intro a {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+body #content .op-pricing-page.op-pricing-reference .op-plan-intro a {
+  color: var(--op-pricing-mint);
+}
+
+body #content .op-pricing-page.op-pricing-reference .op-plan-card {
+  --op-plan-accent: var(--op-pricing-mint);
+  --op-pricing-card-surface: linear-gradient(#0f1824, #0f1824);
+  border-radius: 16px;
+  border-color: transparent;
+  background: var(--op-pricing-card-surface) padding-box, var(--op-pricing-accent-gradient) border-box;
+}
+
+body #content .op-pricing-page.op-pricing-reference .op-plan-card--featured {
+  --op-pricing-card-surface: radial-gradient(circle at 50% 15%, #163437, #131b26 55%);
+  box-shadow: 0 0 26px rgba(70, 253, 174, .18);
+}
+
+body #content .op-pricing-page.op-pricing-reference :is(.op-plan-badge, .op-plan-check, .op-plan-cta) {
+  background: var(--op-pricing-accent-gradient);
+  color: #0a1616;
+}
+
+body #content .op-pricing-page.op-pricing-reference .op-plan-badge {
+  z-index: 1;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-shadow: none;
+  box-shadow: 0 0 22px rgba(70, 253, 174, .32);
+}
+
+body #content .op-pricing-page.op-pricing-reference :is(.op-plan-badge, .op-plan-desc, .op-plan-period, .op-plan-cta, .op-plan-features li, .op-plan-features li > span:not([aria-hidden="true"])) {
+  font-size: 16px;
+}
+
+body #content .op-pricing-page.op-pricing-reference :is(.op-plan-intro a, .op-plan-cta, .op-plan-track):focus-visible {
+  outline-color: var(--op-pricing-mint);
+}
+
+@media (max-width: 767px) {
+  body #content > .op-pricing-page.op-pricing-reference { padding: 40px 0 24px !important; }
+
+  body #content .op-pricing-page.op-pricing-reference .op-plan-intro,
+  body #content .op-pricing-page.op-pricing-reference .op-plan-intro a { font-size: 16px; }
+
+  body #content .op-pricing-page.op-pricing-reference :is(.op-plan-badge, .op-plan-desc, .op-plan-period, .op-plan-cta, .op-plan-features li, .op-plan-features li > span:not([aria-hidden="true"])) {
+    font-size: 14px;
+  }
+
+  body #content .op-pricing-page.op-pricing-reference .op-plan-cta { font-weight: 400; }
+}
+
+@media (forced-colors: active), print {
+  body #content .op-pricing-page.op-pricing-reference .op-plan-heading h1 {
+    background-image: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}
+
+@media (forced-colors: active) {
+  body #content .op-pricing-page.op-pricing-reference .op-plan-card { border-color: CanvasText; }
+}

@@ -1,0 +1,169 @@
+/* Host integration only: component rules and fonts come from the verified CSS. */
+@scope (.otc-reference-chrome){:scope[data-otc-reference-chrome]{min-height:0!important;width:100%;margin:0;padding:0;box-sizing:border-box}}
+[data-otc-reference-chrome=header]{height:64px}
+.otc-reference-chrome .hn12-search-panel form{margin:0}
+.otc-reference-chrome .sv19-timezone-note{font-size:12px;line-height:18px;color:#aeabbc;margin:12px 0 0}
+.otc-reference-chrome [aria-disabled=true]{cursor:not-allowed}
+.otc-reference-chrome [data-otc-chrome-closed][aria-disabled=true]{opacity:.4}
+@media(max-width:1023px){
+ [data-otc-reference-chrome=header]{height:104px}
+ body.otc-reference-home .otc-reference,body.otc-reference-portal .otc-reference{margin-top:-104px!important}
+}
+@scope (.otc-reference-chrome) {
+ @media (max-width:767px) {
+  :scope[data-otc-reference-chrome=footer]{padding-bottom:64px}
+  :scope[data-otc-reference-chrome=footer] .footer-precision-v7{padding-bottom:0}
+ }
+}
+@scope (.otc-reference){@media(max-width:1023px){:scope[data-otc-reference]{padding-bottom:0}}}
+
+/* Give tablet widths the same bottom navigation as phones. */
+@scope (.otc-reference-chrome) {
+ @media (min-width:768px) and (max-width:1023px) {
+  :scope #audit-bottom-nav { position:fixed; bottom:0; left:0; right:0; z-index:45; height:64px; padding:6px 12px max(6px,env(safe-area-inset-bottom)); display:flex; justify-content:space-around; background:rgba(12,12,18,.96); border-top:1px solid rgba(255,255,255,.07); backdrop-filter:blur(16px); }
+  :scope #audit-bottom-nav a,:scope #audit-bottom-nav button { display:flex; flex-direction:column; gap:3px; align-items:center; justify-content:center; font-size:9px; color:#aeabbc; min-width:48px; padding:0 4px; }
+  :scope #audit-bottom-nav .icon { width:20px; height:20px; }
+ }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+    body.otc-has-bottom-navigation,
+    body:has(.otc-reference > #sidebar):has([data-otc-reference-chrome="footer"] #audit-bottom-nav) {
+        padding-bottom: 64px;
+    }
+}
+
+/* Shared footer utility strip */
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal {
+    border-top: 1px solid #363644;
+    background: #060911;
+}
+
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal > .fp7-container {
+    display: block;
+    padding-block: 20px 24px;
+    color: #d3d0de;
+}
+
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal__body {
+    display: grid;
+    row-gap: 10px;
+    min-width: 0;
+}
+
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal__body nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 clamp(14px, 2vw, 26px);
+}
+
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal__body nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #f4f2ee;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal__body nav a:hover {
+    color: #c6f135;
+}
+
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal__meta {
+    font-size: .8125rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal__copyright {
+    margin: 0;
+}
+
+@media (max-width: 767px) {
+    [data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal > .fp7-container {
+        padding-block: 8px 12px;
+    }
+
+    [data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-legal__body {
+        row-gap: 8px;
+    }
+}
+
+/* The footer is rendered outside the account shell, but shares the sidebar's offset. */
+@media (min-width: 1024px) {
+    body:has(.otc-reference > #sidebar) {
+        --otc-account-sidebar-width: 240px;
+    }
+
+    body:has(.otc-reference.collapse > #sidebar) {
+        --otc-account-sidebar-width: 72px;
+    }
+
+    .otc-reference > #sidebar {
+        width: var(--otc-account-sidebar-width);
+    }
+
+    .otc-reference > #sidebar > .side-footer {
+        box-sizing: border-box;
+        min-block-size: var(--otc-account-legal-height, auto);
+    }
+
+    .otc-reference > #sidebar + #app {
+        margin-left: var(--otc-account-sidebar-width);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .otc-reference > #sidebar {
+            transition: none;
+        }
+    }
+}
+
+@media (min-width: 1280px) {
+    body:has(.otc-reference > #sidebar) {
+        --otc-account-sidebar-width: 256px;
+    }
+}
+
+body:has(.otc-reference > #sidebar) [data-otc-reference-chrome="footer"] .footer-precision-v7 {
+    container: account-footer / inline-size;
+    margin-left: var(--otc-account-sidebar-width, 0px);
+}
+
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    body:has(.otc-reference > #sidebar) [data-otc-reference-chrome="footer"] .footer-precision-v7 {
+        transition: margin-left 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+}
+
+body:has(.otc-reference > #sidebar) [data-otc-reference-chrome="footer"] .fp7-content {
+    overflow-wrap: anywhere;
+}
+
+@container account-footer (width < 900px) {
+    body:has(.otc-reference > #sidebar) [data-otc-reference-chrome="footer"] .fp7-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px 24px;
+    }
+
+    body:has(.otc-reference > #sidebar) [data-otc-reference-chrome="footer"] .fp7-about {
+        grid-column: 1 / -1;
+    }
+}
+
+@container account-footer (width < 560px) {
+    body:has(.otc-reference > #sidebar) [data-otc-reference-chrome="footer"] .fp7-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Account pages: keep the footer CTA straddling the divider like other pages while
+   leaving the fixed sidebar uncovered; the footer content itself is offset to the right. */
+body:has(.otc-reference > #sidebar) [data-otc-reference-chrome="footer"] {
+    background: transparent !important;
+    pointer-events: none;
+}
+
+body:has(.otc-reference > #sidebar) [data-otc-reference-chrome="footer"] > .footer-precision-v7 {
+    pointer-events: auto;
+}

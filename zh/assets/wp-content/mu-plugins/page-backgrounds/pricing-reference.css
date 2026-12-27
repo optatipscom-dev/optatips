@@ -1,0 +1,211 @@
+/* Shared presentation; all plan terms and destinations come from membership settings. */
+body #content .op-pricing-reference {
+  padding: 0 0 60px !important;
+  background: linear-gradient(145deg, transparent 35%, rgba(255,255,255,.015) 35% 60%, transparent 60%), #101923 !important;
+  color: #adbedc;
+  font-family: "Saira", sans-serif;
+}
+body #content .op-pricing-reference::before,
+body #content .op-pricing-reference::after { content: none !important; display: none !important; }
+body #content .op-pricing-home { padding-top: 60px !important; }
+body #content .op-pricing-reference > .op-container {
+  width: 100% !important;
+  max-width: 1400px !important;
+  padding: 0 15px !important;
+  margin: 0 auto !important;
+  box-sizing: border-box;
+}
+body #content .op-pricing-reference .op-breadcrumb {
+  width: 100vw;
+  box-sizing: border-box;
+  margin: 0 calc(50% - 50vw) 50px !important;
+  padding: 10px max(15px, calc((100vw - 1400px) / 2 + 15px)) !important;
+  background: rgba(178,184,192,.1);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #677387;
+  font-size: 16px;
+  line-height: 28px;
+}
+body #content .op-pricing-reference .op-breadcrumb a { color: #adbedc; }
+body #content .op-pricing-reference .op-breadcrumb strong { color: #677387; font-weight: 400; }
+body #content .op-pricing-reference .op-plan-heading { text-align: center; }
+body #content .op-pricing-reference .op-plan-heading :is(h1, h2) {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(30px, 4vw, 40px);
+  line-height: 1.2;
+  font-weight: 700;
+  color: #ffd259;
+}
+body #content .op-pricing-reference .op-plan-heading :is(h1, h2)::before,
+body #content .op-pricing-reference .op-plan-heading :is(h1, h2)::after { content: none; }
+body #content .op-pricing-reference .op-plan-title-rule {
+  display: block;
+  height: 6px;
+  width: 82px;
+  margin: 25px auto;
+  background: linear-gradient(to right, #ffc629 0 6px, transparent 6px 15px, #ffc629 15px 65px, transparent 65px 76px, #ffc629 76px);
+}
+body #content .op-pricing-reference .op-plan-intro {
+  max-width: 1120px;
+  margin: 0 auto 40px;
+  padding: 0;
+  text-align: center;
+  font-size: 16px;
+  line-height: 25px;
+  color: #adbedc;
+}
+body #content .op-pricing-reference .op-plan-intro a { color: #fc0; font-weight: 400; text-decoration: none; }
+body #content .op-pricing-reference .op-plan-track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding: 0 0 28px;
+  margin: 0;
+}
+body #content .op-pricing-reference .op-plan-card {
+  --op-plan-accent: #13d58a;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 438px;
+  padding: 34px 30px 22px;
+  box-sizing: border-box;
+  border: 1px solid #344150;
+  border-radius: 0;
+  background: rgba(15,24,36,.82);
+  box-shadow: inset 0 0 0 1px rgba(126,145,168,.05);
+}
+body #content .op-pricing-reference .op-plan-card--featured {
+  --op-plan-accent: #ffd259;
+  background: radial-gradient(circle at 50% 15%, rgba(255,210,89,.17), rgba(19,27,38,.94) 55%);
+  border-color: #ffd259;
+  box-shadow: 0 0 26px rgba(255,201,55,.22), inset 0 0 0 1px rgba(255,210,89,.12);
+}
+body #content .op-pricing-reference .op-plan-badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 196px;
+  box-sizing: border-box;
+  padding: 7px 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg,#ffe685,#ffd259);
+  box-shadow: 0 0 22px rgba(255,210,89,.48);
+  text-align: center;
+  color: #111923;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+body #content .op-pricing-reference .op-plan-name {
+  margin: 0;
+  font-size: 25px;
+  line-height: 30px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--op-plan-accent);
+}
+body #content .op-pricing-reference .op-plan-desc {
+  margin: 5px 0 22px;
+  color: #d0d9e8;
+  font-size: 16px;
+  line-height: 24px;
+}
+body #content .op-pricing-reference :is(.op-plan-header, .op-plan-price-block) {
+  position: relative;
+  border-bottom: 1px solid #344150;
+}
+body #content .op-pricing-reference :is(.op-plan-header, .op-plan-price-block)::after { content: none; display: none; }
+body #content .op-pricing-reference .op-plan-price-block {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: 12px;
+  min-height: 116px;
+  padding: 15px 0;
+  box-sizing: border-box;
+}
+body #content .op-pricing-reference .op-plan-price { font-size: 50px; line-height: 50px; font-weight: 400; color: var(--op-plan-accent); }
+body #content .op-pricing-reference .op-plan-period { margin-top: 0; white-space: nowrap; font-size: 15px; line-height: 23px; color: #adbedc; }
+body #content .op-pricing-reference .op-plan-features {
+  flex: 1;
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+  color: #e1e7f0;
+  font-size: 15px;
+  line-height: 22px;
+}
+body #content .op-pricing-reference .op-plan-features li { display: flex; align-items: flex-start; gap: 11px; margin: 0; padding: 0; }
+body #content .op-pricing-reference .op-plan-features li + li { margin-top: 13px; }
+body #content .op-pricing-reference .op-plan-check { display: flex; align-items: center; justify-content: center; flex: 0 0 14px; width: 14px; height: 14px; margin-top: 2px; background: var(--op-plan-accent); color: #12202b; border-radius: 50%; }
+body #content .op-pricing-reference .op-plan-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  margin-top: auto;
+  padding: 8px 12px;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 5px;
+  background: linear-gradient(90deg,#17d990,#08c77d);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22);
+  color: #111923;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+body #content .op-pricing-reference .op-plan-card--featured .op-plan-cta { background: linear-gradient(90deg,#ffe684,#f1c94f); }
+body #content .op-pricing-reference .op-plan-cta:hover { opacity: .9; }
+body #content .op-pricing-reference :is(.op-plan-cta, .op-plan-track):focus-visible { outline: 2px solid #ffd259; outline-offset: 3px; }
+@media (min-width: 991px) and (max-width: 1279px) {
+  body #content .op-pricing-reference .op-plan-card { padding-left: 24px; padding-right: 24px; }
+}
+@media (max-width: 990px) {
+  body #content .op-pricing-reference .op-plan-track {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 20px 42px 28px;
+    scroll-padding-inline: 42px;
+  }
+  body #content .op-pricing-reference .op-plan-track::-webkit-scrollbar { display: none; }
+  body #content .op-pricing-reference .op-plan-card {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  body #content .op-pricing-reference .op-plan-intro { margin-bottom: 20px; }
+}
+@media (max-width: 767px) {
+  body #content .op-pricing-reference .op-breadcrumb { margin-bottom: 32px !important; }
+}
+@media (max-width: 639px) {
+  body #content .op-pricing-reference .op-plan-card { padding: 22px 10px 12px; }
+  body #content .op-pricing-reference .op-plan-name { font-size: 23px; }
+  body #content .op-pricing-reference .op-plan-desc { margin-bottom: 14px; }
+  body #content .op-pricing-reference .op-plan-price-block { min-height: 96px; padding-block: 10px; }
+  body #content .op-pricing-reference .op-plan-price { font-size: 38px; line-height: 44px; }
+  body #content .op-pricing-reference .op-plan-features { margin: 12px 0; font-size: 13px; line-height: 19px; }
+  body #content .op-pricing-reference .op-plan-features li + li { margin-top: 8px; }
+  body #content .op-pricing-reference .op-plan-cta { min-height: 48px; font-size: 16px; }
+}
+
+/* Homepage title spacing without the decorative rule. */
+body.home #content .op-pricing-home .op-plan-heading h2 { margin-bottom: 24px; }

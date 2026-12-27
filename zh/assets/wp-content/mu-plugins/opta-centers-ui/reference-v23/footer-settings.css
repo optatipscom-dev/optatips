@@ -1,0 +1,203 @@
+[data-otc-reference-chrome="footer"] .fp7-record {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 100%;
+    margin-top: 20px;
+    padding: 10px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    color: rgb(244, 242, 238);
+    text-decoration: none;
+    transition: background-color 0.15s, border-color 0.15s;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-record:hover {
+    border-color: rgba(198, 241, 53, 0.5);
+    background: rgba(255, 255, 255, 0.09);
+}
+
+[data-otc-reference-chrome="footer"] .fp7-record:focus-visible {
+    outline: 2px solid var(--lime, #c6f135);
+    outline-offset: 3px;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-record b {
+    flex: 0 0 auto;
+    font: 900 28px / 1 "OptaTips v23 Big Shoulders", "OptaTips v23 Instrument Sans", sans-serif;
+    letter-spacing: 0.01em;
+    color: rgb(244, 242, 238);
+}
+
+[data-otc-reference-chrome="footer"] .fp7-record span {
+    min-width: 0;
+    white-space: pre-line;
+    font: 500 13px / 18px "OptaTips v23 Instrument Sans", sans-serif;
+    color: rgb(174, 171, 188);
+}
+
+@media (max-width: 420px) {
+    [data-otc-reference-chrome="footer"] .fp7-record {
+        gap: 9px;
+        padding: 9px 12px;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-record b {
+        font-size: 25px;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-record span {
+        font-size: 12.5px;
+        line-height: 17px;
+    }
+}
+
+/* Lift the footer so its top card can straddle the section divider above it. */
+[data-otc-reference-chrome="footer"] { position: relative; z-index: 8; overflow: visible !important; }
+[data-otc-reference-chrome="footer"] .footer-precision-v7 { overflow: visible !important; }
+
+/* Footer shell matches the site content-page width; vertical whitespace is halved. */
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-container {
+    width: min(calc(100% - 40px), 1370px);
+    max-width: none;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+[data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-content {
+    padding-top: 0;
+    padding-bottom: 40px;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-content > .fp7-grid {
+    margin-top: 40px;
+    grid-template-columns: minmax(310px, 1.35fr) repeat(4, minmax(0, 1fr));
+    gap: 40px 28px;
+}
+
+@media (min-width: 768px) and (max-width: 1179px) {
+    [data-otc-reference-chrome="footer"] .fp7-content > .fp7-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 24px;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-about {
+        grid-column: span 2;
+    }
+}
+
+/* Footer CTA card: typography, spacing and actions echo the reference site; colours follow OptaTips. */
+[data-otc-reference-chrome="footer"] .fp7-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: -34px;
+    padding: 26px 30px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 20px;
+    background: radial-gradient(500px 220px at 100% 0, rgba(255, 255, 255, 0.32), transparent 60%), linear-gradient(120deg, #9ec71a, #c6f135 55%, #d9ff6b);
+    color: #0b0f05;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta-copy {
+    min-width: 0;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta-kicker {
+    display: block;
+    font: 700 12px / 16px "OptaTips v23 JetBrains Mono", monospace;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(11, 15, 5, 0.72);
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta h2 {
+    max-width: 720px;
+    margin: 4px 0 0 !important;
+    font: 900 30px / 1.05 "OptaTips v23 Big Shoulders", "OptaTips v23 Instrument Sans", sans-serif !important;
+    letter-spacing: -0.01em;
+    color: #0b0f05 !important;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 20px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: #0b0f05;
+    color: #f4f2ee !important;
+    font: 700 14px / 1 "OptaTips v23 Instrument Sans", sans-serif;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta-btn:hover {
+    background: #1a2110;
+    color: #c6f135 !important;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta-btn--ghost {
+    border-color: rgba(11, 15, 5, 0.45);
+    background: rgba(11, 15, 5, 0.06);
+    color: #0b0f05 !important;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta-btn--ghost:hover {
+    border-color: #0b0f05;
+    background: rgba(11, 15, 5, 0.14);
+    color: #0b0f05 !important;
+}
+
+[data-otc-reference-chrome="footer"] .fp7-cta a:focus-visible {
+    outline: 2px solid #0b0f05;
+    outline-offset: 3px;
+}
+
+@media (max-width: 860px) {
+    [data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-container {
+        width: min(calc(100% - 28px), 1370px);
+    }
+}
+
+@media (max-width: 767px) {
+    [data-otc-reference-chrome="footer"] .footer-precision-v7 .fp7-content {
+        padding-top: 0;
+        padding-bottom: 20px;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-content > .fp7-grid {
+        margin-top: 28px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 24px;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-about {
+        grid-column: span 2;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-cta {
+        gap: 16px;
+        margin-top: -24px;
+        padding: 20px;
+        border-radius: 16px;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-cta h2 {
+        font-size: 25px !important;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-cta-actions {
+        width: 100%;
+    }
+    [data-otc-reference-chrome="footer"] .fp7-cta-btn {
+        flex: 1 1 150px;
+    }
+}

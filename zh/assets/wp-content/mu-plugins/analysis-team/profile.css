@@ -1,0 +1,13 @@
+.op-site .op-team-badge[data-team-profile]{display:inline-flex;align-items:center;max-width:100%;margin:5px 0 3px;padding:3px 7px;border:1px solid #c4a65880;border-radius:4px;background:#131b26;color:#efd17d!important;font-size:10px!important;font-weight:700;line-height:1.5!important;letter-spacing:.08em;white-space:normal;vertical-align:middle;overflow-wrap:anywhere}
+.op-team-badge:before{content:"◈";margin-inline-end:5px;font-size:12px}
+.op-team-badge[data-team-profile="27947"]:before{content:none;margin:0}
+.op-premium-tipster-copy>.op-team-badge,.op-super-tipster .op-team-badge,.op-free-source .op-team-badge{display:flex;width:fit-content}
+.op-team-role{display:block;color:#aabbcf;font-size:11px;line-height:1.5}
+.op-team-source{margin:20px 0;padding:18px 20px;border:1px solid #c4a65860;border-inline-start:3px solid #d6b660;border-radius:6px;background:#131b2680;color:#c5d0df}
+.op-team-source>strong{color:#efd17d}.op-team-source p{margin:8px 0;line-height:1.7}.op-team-source>div{display:flex;gap:18px;flex-wrap:wrap}.op-team-source a{color:#efd17d;text-decoration:underline;text-underline-offset:3px}
+.op-tipster-single-author>.op-team-badge{font-style:normal}.op-tipster-hero-copy>.op-team-badge{align-self:center}
+@media(max-width:600px){.op-team-source{padding:14px}.op-site .op-team-badge[data-team-profile]{font-size:9px!important;letter-spacing:.04em}.op-premium-tipster-copy{min-width:0}.op-premium-tipster-name{overflow-wrap:anywhere}}
+
+.page-template-page-premium-soccer-tips .op-site .op-premium-tipster-copy>.op-team-badge[data-team-profile="27947"]~.op-team-role{display:none}
+.home .op-site .op-premium-tipster-copy>.op-team-badge[data-team-profile="27947"]~.op-team-role{display:none}
+.op-site .op-team-badge[data-team-profile="27947"]{text-transform:none!important}
