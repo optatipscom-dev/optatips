@@ -1,0 +1,1196 @@
+/* Authorized source typography and layout, scoped to the guide body. */
+@font-face{font-family:Guide Big Shoulders;font-style:normal;font-weight:100 900;font-display:swap;src:url(6737c29012651fc4.001-r-7mugpfu.woff2)format("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:Guide Big Shoulders;font-style:normal;font-weight:100 900;font-display:swap;src:url(3166ce27c977ceeb.016j3pq2se5f3.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Guide Big Shoulders;font-style:normal;font-weight:100 900;font-display:swap;src:url(b321c3467f72ab6d.p.2mx8o19a7jz1u.woff2)format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+.opta-guide-reference.opta-guide-reference.dNlGBW_variable{--font-heading:"Guide Big Shoulders"}
+@font-face{font-family:Guide Instrument Sans;font-style:normal;font-weight:400 700;font-stretch:100%;font-display:swap;src:url(62f37606a5bd6f6f-s.0klc_mi0-5f4_.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Guide Instrument Sans;font-style:normal;font-weight:400 700;font-stretch:100%;font-display:swap;src:url(4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2)format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Guide Instrument Sans Fallback;src:local(Arial);ascent-override:94.42%;descent-override:24.33%;line-gap-override:0.0%;size-adjust:102.74%}
+.opta-guide-reference.opta-guide-reference.bTvpVa_className{font-family:Guide Instrument Sans,Guide Instrument Sans Fallback;font-style:normal}
+.opta-guide-reference.opta-guide-reference.bTvpVa_variable{--font-body:"Guide Instrument Sans", "Guide Instrument Sans Fallback"}
+@font-face{font-family:Guide JetBrains Mono;font-style:normal;font-weight:100 800;font-display:swap;src:url(258bd0ab5fdd762a-s.2f7nqdagzwx2-.woff2)format("woff2");unicode-range:U+460-52F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:Guide JetBrains Mono;font-style:normal;font-weight:100 800;font-display:swap;src:url(99a2019bdfa8519b-s.176arc174-8zp.woff2)format("woff2");unicode-range:U+301,U+400-45F,U+490-491,U+4B0-4B1,U+2116}
+@font-face{font-family:Guide JetBrains Mono;font-style:normal;font-weight:100 800;font-display:swap;src:url(44e0cb21b0d052b7-s.0bp8oijd_gu96.woff2)format("woff2");unicode-range:U+370-377,U+37A-37F,U+384-38A,U+38C,U+38E-3A1,U+3A3-3FF}
+@font-face{font-family:Guide JetBrains Mono;font-style:normal;font-weight:100 800;font-display:swap;src:url(f9cd5a77d065db98-s.1fby2rem9ngyr.woff2)format("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:Guide JetBrains Mono;font-style:normal;font-weight:100 800;font-display:swap;src:url(954d21e04331b2ae-s.0vfdmo25voy_0.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Guide JetBrains Mono;font-style:normal;font-weight:100 800;font-display:swap;src:url(53897e768d329f66-s.3t6q91iet4nsy.woff2)format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Guide JetBrains Mono Fallback;src:local(Arial);ascent-override:75.79%;descent-override:22.29%;line-gap-override:0.0%;size-adjust:134.59%}
+.opta-guide-reference.opta-guide-reference.pDwufG_variable{--font-figures:"Guide JetBrains Mono", "Guide JetBrains Mono Fallback"}
+
+.opta-guide-reference.opta-guide-reference {
+    display: block;
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body), system-ui, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: normal;
+}
+.opta-guide-reference.opta-guide-reference :is(h1, h2, h3, h4, p, ol, ul, dl) {
+    letter-spacing: inherit;
+}
+.opta-guide-reference.opta-guide-reference :is(h1, h2, h3, h4)::before {
+    content: none;
+}
+.opta-guide-reference.opta-guide-reference [hidden] {
+    display: none !important;
+}
+.opta-guide-reference.opta-guide-reference #questions {
+    scroll-margin-top: 112px;
+}
+
+@supports (((-webkit-hyphens:none)) and (not (margin-trim:block))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){
+.opta-guide-reference,.opta-guide-reference *,.opta-guide-reference:before,.opta-guide-reference *:before,.opta-guide-reference:after,.opta-guide-reference *:after{--guide-tw-translate-x:0;--guide-tw-translate-y:0;--guide-tw-translate-z:0;--guide-tw-scale-x:1;--guide-tw-scale-y:1;--guide-tw-scale-z:1;--guide-tw-rotate-x:initial;--guide-tw-rotate-y:initial;--guide-tw-rotate-z:initial;--guide-tw-skew-x:initial;--guide-tw-skew-y:initial;--guide-tw-scroll-snap-strictness:proximity;--guide-tw-space-y-reverse:0;--guide-tw-space-x-reverse:0;--guide-tw-divide-y-reverse:0;--guide-tw-border-style:solid;--guide-tw-gradient-position:initial;--guide-tw-gradient-from:#0000;--guide-tw-gradient-via:#0000;--guide-tw-gradient-to:#0000;--guide-tw-gradient-stops:initial;--guide-tw-gradient-via-stops:initial;--guide-tw-gradient-from-position:0%;--guide-tw-gradient-via-position:50%;--guide-tw-gradient-to-position:100%;--guide-tw-leading:initial;--guide-tw-font-weight:initial;--guide-tw-tracking:initial;--guide-tw-ordinal:initial;--guide-tw-slashed-zero:initial;--guide-tw-numeric-figure:initial;--guide-tw-numeric-spacing:initial;--guide-tw-numeric-fraction:initial;--guide-tw-shadow:0 0 #0000;--guide-tw-shadow-color:initial;--guide-tw-shadow-alpha:100%;--guide-tw-inset-shadow:0 0 #0000;--guide-tw-inset-shadow-color:initial;--guide-tw-inset-shadow-alpha:100%;--guide-tw-ring-color:initial;--guide-tw-ring-shadow:0 0 #0000;--guide-tw-inset-ring-color:initial;--guide-tw-inset-ring-shadow:0 0 #0000;--guide-tw-ring-inset:initial;--guide-tw-ring-offset-width:0px;--guide-tw-ring-offset-color:#fff;--guide-tw-ring-offset-shadow:0 0 #0000;--guide-tw-outline-style:solid;--guide-tw-blur:initial;--guide-tw-brightness:initial;--guide-tw-contrast:initial;--guide-tw-grayscale:initial;--guide-tw-hue-rotate:initial;--guide-tw-invert:initial;--guide-tw-opacity:initial;--guide-tw-saturate:initial;--guide-tw-sepia:initial;--guide-tw-drop-shadow:initial;--guide-tw-drop-shadow-color:initial;--guide-tw-drop-shadow-alpha:100%;--guide-tw-drop-shadow-size:initial;--guide-tw-backdrop-blur:initial;--guide-tw-backdrop-brightness:initial;--guide-tw-backdrop-contrast:initial;--guide-tw-backdrop-grayscale:initial;--guide-tw-backdrop-hue-rotate:initial;--guide-tw-backdrop-invert:initial;--guide-tw-backdrop-opacity:initial;--guide-tw-backdrop-saturate:initial;--guide-tw-backdrop-sepia:initial;--guide-tw-duration:initial;--guide-tw-ease:initial;--guide-tw-content:"";--cromo-turn:120deg}
+}
+.opta-guide-reference,.opta-guide-reference{--font-sans:var(--font-body), system-ui, sans-serif;--font-mono:var(--font-figures), ui-monospace, "SFMono-Regular", monospace;--color-red-100:#ffe2e2;--color-red-300:#ffa3a3;--color-red-400:#ff6568;--color-red-500:#fb2c36;--color-red-600:#e40014;--color-red-700:#bf000f;--color-red-800:#9f0712;--color-red-900:#82181a;--color-red-950:#460809;--color-orange-500:#fe6e00;--color-amber-50:#fffbeb;--color-amber-100:#fef3c6;--color-amber-200:#fee685;--color-amber-300:#ffd236;--color-amber-400:#fcbb00;--color-amber-500:#f99c00;--color-amber-800:#953d00;--color-yellow-300:#ffe02a;--color-yellow-400:#fac800;--color-yellow-500:#edb200;--color-yellow-600:#cd8900;--color-yellow-800:#874b00;--color-yellow-900:#733e0a;--color-lime-500:#80cd00;--color-green-100:#dcfce7;--color-green-300:#7bf1a8;--color-green-400:#05df72;--color-green-500:#00c758;--color-green-600:#00a544;--color-green-900:#0d542b;--color-green-950:#032e15;--color-emerald-400:#00d294;--color-emerald-500:#00bb7f;--color-black:#000;--color-white:#fff;--spacing:.25rem;--container-xs:20rem;--container-sm:24rem;--container-md:28rem;--container-lg:32rem;--container-xl:36rem;--container-2xl:42rem;--container-3xl:48rem;--container-4xl:56rem;--container-5xl:64rem;--container-6xl:72rem;--container-7xl:80rem;--text-xs:.75rem;--text-xs--line-height:calc(1 / .75);--text-sm:.875rem;--text-sm--line-height:calc(1.25 / .875);--text-base:1rem;--text-base--line-height:calc(1.5 / 1);--text-lg:1.125rem;--text-lg--line-height:calc(1.75 / 1.125);--text-xl:1.25rem;--text-xl--line-height:calc(1.75 / 1.25);--text-2xl:1.5rem;--text-2xl--line-height:calc(2 / 1.5);--text-3xl:1.875rem;--text-3xl--line-height:calc(2.25 / 1.875);--text-4xl:2.25rem;--text-4xl--line-height:calc(2.5 / 2.25);--text-5xl:3rem;--text-5xl--line-height:1;--text-6xl:3.75rem;--text-6xl--line-height:1;--text-7xl:4.5rem;--text-7xl--line-height:1;--text-8xl:6rem;--text-8xl--line-height:1;--font-weight-normal:400;--font-weight-medium:500;--font-weight-semibold:600;--font-weight-bold:700;--font-weight-extrabold:800;--font-weight-black:900;--tracking-tight:-.025em;--tracking-normal:0em;--tracking-wide:.025em;--tracking-wider:.05em;--tracking-widest:.1em;--leading-tight:1.25;--leading-snug:1.375;--leading-normal:1.5;--leading-relaxed:1.625;--radius-2xl:1rem;--radius-3xl:1.5rem;--shadow-md:0 4px 6px -1px #0000001a, 0 2px 4px -1px #0000000f;--ease-in-out:cubic-bezier(.4, 0, .2, 1);--animate-spin:guide-spin 1s linear infinite;--animate-ping:guide-ping 1s cubic-bezier(0, 0, .2, 1) infinite;--animate-pulse:guide-pulse 2s cubic-bezier(.4, 0, .6, 1) infinite;--blur-sm:8px;--blur-md:12px;--blur-xl:24px;--blur-3xl:64px;--aspect-video:16 / 9;--default-transition-duration:.15s;--default-transition-timing-function:cubic-bezier(.4, 0, .2, 1);--default-font-family:var(--font-body), system-ui, sans-serif;--default-mono-font-family:var(--font-figures), ui-monospace, "SFMono-Regular", monospace;--font-heading:var(--font-heading);--color-accent:var(--accent)}
+@supports (color:lab(0% 0 0)){
+.opta-guide-reference,.opta-guide-reference{--color-red-100:lab(92.243% 10.2865 3.83865);--color-red-300:lab(76.5514% 36.422 15.5335);--color-red-400:lab(63.7053% 60.745 31.3109);--color-red-500:lab(55.4814% 75.0732 48.8528);--color-red-600:lab(48.4493% 77.4328 61.5452);--color-red-700:lab(40.4273% 67.2623 53.7441);--color-red-800:lab(33.7174% 55.8993 41.0293);--color-red-900:lab(28.5139% 44.5539 29.0463);--color-red-950:lab(13.003% 29.04 16.7519);--color-orange-500:lab(64.272% 57.1788 90.3583);--color-amber-50:lab(98.6252% -.635922 8.42309);--color-amber-100:lab(95.916% -1.21653 23.111);--color-amber-200:lab(91.7203% -.505269 49.9084);--color-amber-300:lab(86.4156% 6.13147 78.3961);--color-amber-400:lab(80.1641% 16.6016 99.2089);--color-amber-500:lab(72.7183% 31.8672 97.9407);--color-amber-800:lab(37.8822% 37.1699 52.2718);--color-yellow-300:lab(89.7033% -.480294 84.4917);--color-yellow-400:lab(83.2664% 8.65132 106.895);--color-yellow-500:lab(76.3898% 14.5258 98.4589);--color-yellow-600:lab(62.7799% 22.4197 86.1544);--color-yellow-800:lab(38.7484% 23.5833 51.4916);--color-yellow-900:lab(32.3865% 21.1273 38.5959);--color-lime-500:lab(75.3197% -46.6547 86.1778);--color-green-100:lab(96.1861% -13.8464 6.52365);--color-green-300:lab(86.9953% -47.2691 25.0054);--color-green-400:lab(78.503% -64.9265 39.7492);--color-green-500:lab(70.5521% -66.5147 45.8073);--color-green-600:lab(59.0978% -58.6621 41.2579);--color-green-900:lab(30.797% -29.6927 17.382);--color-green-950:lab(15.6845% -20.4225 11.7249);--color-emerald-400:lab(75.0771% -60.7313 19.4147);--color-emerald-500:lab(66.9756% -58.27 19.5419)}
+}
+.opta-guide-reference.opta-guide-reference,.opta-guide-reference.opta-guide-reference *,.opta-guide-reference.opta-guide-reference:after,.opta-guide-reference.opta-guide-reference *:after,.opta-guide-reference.opta-guide-reference:before,.opta-guide-reference.opta-guide-reference *:before{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+.opta-guide-reference.opta-guide-reference ::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}
+.opta-guide-reference.opta-guide-reference,.opta-guide-reference.opta-guide-reference{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}
+.opta-guide-reference.opta-guide-reference hr{height:0;color:inherit;border-top-width:1px}
+.opta-guide-reference.opta-guide-reference abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}
+.opta-guide-reference.opta-guide-reference h1,.opta-guide-reference.opta-guide-reference h2,.opta-guide-reference.opta-guide-reference h3,.opta-guide-reference.opta-guide-reference h4,.opta-guide-reference.opta-guide-reference h5,.opta-guide-reference.opta-guide-reference h6{font-size:inherit;font-weight:inherit}
+.opta-guide-reference.opta-guide-reference a{color:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}
+.opta-guide-reference.opta-guide-reference b,.opta-guide-reference.opta-guide-reference strong{font-weight:bolder}
+.opta-guide-reference.opta-guide-reference code,.opta-guide-reference.opta-guide-reference kbd,.opta-guide-reference.opta-guide-reference samp,.opta-guide-reference.opta-guide-reference pre{font-family:var(--default-mono-font-family,ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}
+.opta-guide-reference.opta-guide-reference small{font-size:80%}
+.opta-guide-reference.opta-guide-reference sub,.opta-guide-reference.opta-guide-reference sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}
+.opta-guide-reference.opta-guide-reference sub{bottom:-.25em}
+.opta-guide-reference.opta-guide-reference sup{top:-.5em}
+.opta-guide-reference.opta-guide-reference table{text-indent:0;border-color:inherit;border-collapse:collapse}
+.opta-guide-reference.opta-guide-reference :-moz-focusring:where(:not(iframe)){outline:auto}
+.opta-guide-reference.opta-guide-reference progress{vertical-align:baseline}
+.opta-guide-reference.opta-guide-reference summary{display:list-item}
+.opta-guide-reference.opta-guide-reference ol,.opta-guide-reference.opta-guide-reference ul,.opta-guide-reference.opta-guide-reference menu{list-style:none}
+.opta-guide-reference.opta-guide-reference img,.opta-guide-reference.opta-guide-reference svg,.opta-guide-reference.opta-guide-reference video,.opta-guide-reference.opta-guide-reference canvas,.opta-guide-reference.opta-guide-reference audio,.opta-guide-reference.opta-guide-reference iframe,.opta-guide-reference.opta-guide-reference embed,.opta-guide-reference.opta-guide-reference object{vertical-align:middle;display:block}
+.opta-guide-reference.opta-guide-reference img,.opta-guide-reference.opta-guide-reference video{max-width:100%;height:auto}
+.opta-guide-reference.opta-guide-reference button,.opta-guide-reference.opta-guide-reference input,.opta-guide-reference.opta-guide-reference select,.opta-guide-reference.opta-guide-reference optgroup,.opta-guide-reference.opta-guide-reference textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}
+.opta-guide-reference.opta-guide-reference ::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}
+.opta-guide-reference.opta-guide-reference :where(select:is([multiple],[size])) optgroup{font-weight:bolder}
+.opta-guide-reference.opta-guide-reference :where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}
+.opta-guide-reference.opta-guide-reference ::file-selector-button{margin-inline-end:4px}
+.opta-guide-reference.opta-guide-reference ::placeholder{opacity:1}
+@supports (not ((-webkit-appearance:-apple-pay-button))) or (contain-intrinsic-size:1px){
+.opta-guide-reference.opta-guide-reference ::placeholder{color:currentColor}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference ::placeholder{color:color-mix(in oklab, currentcolor 50%, transparent)}
+}
+}
+.opta-guide-reference.opta-guide-reference textarea{resize:vertical}
+.opta-guide-reference.opta-guide-reference ::-webkit-search-decoration{-webkit-appearance:none}
+.opta-guide-reference.opta-guide-reference ::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit{display:inline-flex}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-fields-wrapper{padding:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-year-field{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-month-field{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-day-field{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-hour-field{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-minute-field{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-second-field{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-millisecond-field{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-datetime-edit-meridiem-field{padding-block:0}
+.opta-guide-reference.opta-guide-reference ::-webkit-calendar-picker-indicator{line-height:1}
+.opta-guide-reference.opta-guide-reference :-moz-ui-invalid{box-shadow:none}
+.opta-guide-reference.opta-guide-reference button,.opta-guide-reference.opta-guide-reference input:where([type=button],[type=reset],[type=submit]){appearance:button}
+.opta-guide-reference.opta-guide-reference ::file-selector-button{appearance:button}
+.opta-guide-reference.opta-guide-reference ::-webkit-inner-spin-button{height:auto}
+.opta-guide-reference.opta-guide-reference ::-webkit-outer-spin-button{height:auto}
+.opta-guide-reference.opta-guide-reference [hidden]:where(:not([hidden=until-found])){display:none!important}
+.opta-guide-reference.opta-guide-reference,.opta-guide-reference.opta-guide-reference *{border-color:var(--border)}
+.opta-guide-reference.opta-guide-reference{-webkit-text-size-adjust:100%;text-rendering:optimizelegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;scrollbar-gutter:stable}
+.opta-guide-reference.opta-guide-reference[data-scroll-locked]{margin-right:0!important}
+.opta-guide-reference.opta-guide-reference{background-color:var(--background);color:var(--foreground);font-feature-settings:"rlig" 1, "calt" 1;touch-action:manipulation}
+.opta-guide-reference.opta-guide-reference :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.opta-guide-reference.opta-guide-reference h1,.opta-guide-reference.opta-guide-reference h2{font-family:var(--font-heading)}
+.opta-guide-reference.opta-guide-reference h3,.opta-guide-reference.opta-guide-reference h4,.opta-guide-reference.opta-guide-reference h5,.opta-guide-reference.opta-guide-reference h6{font-family:var(--font-body), system-ui, sans-serif;letter-spacing:-.01em}
+.opta-guide-reference.opta-guide-reference h1{letter-spacing:-.01em;font-size:clamp(2rem,5vw,3.5rem);font-weight:800;font-stretch:115%;line-height:1.05}
+.opta-guide-reference.opta-guide-reference h2{letter-spacing:-.005em;font-size:clamp(1.5rem,4vw,2.5rem);font-weight:700;font-stretch:110%;line-height:1.15}
+.opta-guide-reference.opta-guide-reference h3{font-size:clamp(1.25rem,3vw,2rem);font-weight:600;line-height:1.3}
+.opta-guide-reference.opta-guide-reference h4{font-size:clamp(1.125rem,2.5vw,1.5rem);font-weight:600;line-height:1.4}
+.opta-guide-reference.opta-guide-reference input,.opta-guide-reference.opta-guide-reference select,.opta-guide-reference.opta-guide-reference textarea,.opta-guide-reference.opta-guide-reference button{touch-action:manipulation;font-size:16px}
+.opta-guide-reference.opta-guide-reference [role=button],.opta-guide-reference.opta-guide-reference input[type=submit],.opta-guide-reference.opta-guide-reference input[type=button],.opta-guide-reference.opta-guide-reference input[type=reset],.opta-guide-reference.opta-guide-reference button{-webkit-tap-highlight-color:transparent}
+.opta-guide-reference.opta-guide-reference .container{max-width:var(--container-7xl);padding-inline:calc(var(--spacing) * 4);margin-inline:auto}
+@media (min-width:40rem){
+.opta-guide-reference.opta-guide-reference .container{padding-inline:calc(var(--spacing) * 6)}
+}
+@media (min-width:64rem){
+.opta-guide-reference.opta-guide-reference .container{padding-inline:calc(var(--spacing) * 8)}
+}
+.opta-guide-reference.opta-guide-reference button,.opta-guide-reference.opta-guide-reference a,.opta-guide-reference.opta-guide-reference .cursor-pointer,.opta-guide-reference.opta-guide-reference [role=button],.opta-guide-reference.opta-guide-reference input[type=submit],.opta-guide-reference.opta-guide-reference input[type=button],.opta-guide-reference.opta-guide-reference input[type=reset],.opta-guide-reference.opta-guide-reference select,.opta-guide-reference.opta-guide-reference summary,.opta-guide-reference.opta-guide-reference [data-radix-dropdown-menu-trigger]{cursor:pointer}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pointer-events-none{pointer-events:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .absolute{position:absolute}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .fixed{position:fixed}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .relative{position:relative}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sticky{position:sticky}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-inset-2{inset:calc(var(--spacing) * -2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-inset-10{inset:calc(var(--spacing) * -10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .inset-0{inset:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .inset-x-0{inset-inline:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .inset-x-2{inset-inline:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .inset-x-5{inset-inline:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-start-\[3px\]{inset-inline-start:-3px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .start-0{inset-inline-start:calc(var(--spacing) * 0)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .start-5{inset-inline-start:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-end-10{inset-inline-end:calc(var(--spacing) * -10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-end-\[3px\]{inset-inline-end:-3px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .end-0{inset-inline-end:calc(var(--spacing) * 0)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .end-3{inset-inline-end:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .end-\[6\%\]{inset-inline-end:6%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-top-4{top:calc(var(--spacing) * -4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-top-6{top:calc(var(--spacing) * -6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-top-10{top:calc(var(--spacing) * -10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .top-2{top:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .top-5{top:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .top-24{top:calc(var(--spacing) * 24)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .top-28{top:calc(var(--spacing) * 28)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .top-36{top:calc(var(--spacing) * 36)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .top-\[24\%\]{top:24%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .top-\[38\%\]{top:38%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .top-\[calc\(var\(--nav-height\)\+env\(safe-area-inset-top\,0px\)\)\]{top:calc(var(--nav-height) + env(safe-area-inset-top,0px))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-bottom-2{bottom:calc(var(--spacing) * -2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-bottom-3{bottom:calc(var(--spacing) * -3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bottom-3{bottom:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .left-1\/2{left:50%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .isolate{isolation:isolate}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-z-10{z-index:calc(10 * -1)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-z-20{z-index:calc(20 * -1)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .z-30{z-index:30}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .z-40{z-index:40}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .container{width:100%}
+@media (min-width:40rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .container{max-width:40rem}
+}
+@media (min-width:48rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .container{max-width:48rem}
+}
+@media (min-width:64rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .container{max-width:64rem}
+}
+@media (min-width:80rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .container{max-width:80rem}
+}
+@media (min-width:96rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .container{max-width:96rem}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-mx-4{margin-inline:calc(var(--spacing) * -4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mx-\[-4\%\]{margin-inline:-4%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mx-auto{margin-inline:auto}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ms-auto{margin-inline-start:auto}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-0\.5{margin-top:calc(var(--spacing) * .5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-1{margin-top:var(--spacing)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-1\.5{margin-top:calc(var(--spacing) * 1.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-2{margin-top:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-3{margin-top:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-4{margin-top:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-5{margin-top:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-6{margin-top:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-7{margin-top:calc(var(--spacing) * 7)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-8{margin-top:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-9{margin-top:calc(var(--spacing) * 9)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mt-12{margin-top:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mb-1{margin-bottom:var(--spacing)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mb-3{margin-bottom:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mb-4{margin-bottom:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mb-5{margin-bottom:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mb-6{margin-bottom:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .block{display:block}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .flex{display:flex}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .grid{display:grid}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hidden{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .inline-flex{display:inline-flex}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .aspect-\[9\/17\]{aspect-ratio:9/17}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-2{width:calc(var(--spacing) * 2);height:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-4{width:calc(var(--spacing) * 4);height:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-5{width:calc(var(--spacing) * 5);height:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-6{width:calc(var(--spacing) * 6);height:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-8{width:calc(var(--spacing) * 8);height:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-9{width:calc(var(--spacing) * 9);height:calc(var(--spacing) * 9)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-11{width:calc(var(--spacing) * 11);height:calc(var(--spacing) * 11)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-12{width:calc(var(--spacing) * 12);height:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-14{width:calc(var(--spacing) * 14);height:calc(var(--spacing) * 14)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-16{width:calc(var(--spacing) * 16);height:calc(var(--spacing) * 16)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-20{width:calc(var(--spacing) * 20);height:calc(var(--spacing) * 20)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-24{width:calc(var(--spacing) * 24);height:calc(var(--spacing) * 24)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .size-40{width:calc(var(--spacing) * 40);height:calc(var(--spacing) * 40)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-1\.5{height:calc(var(--spacing) * 1.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-2{height:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-3{height:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-8{height:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-10{height:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-12{height:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-14{height:calc(var(--spacing) * 14)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-16{height:calc(var(--spacing) * 16)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-32{height:calc(var(--spacing) * 32)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-36{height:calc(var(--spacing) * 36)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-\[18px\]{height:18px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-\[70\%\]{height:70%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-\[88\%\]{height:88%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-auto{height:auto}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .h-full{height:100%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-8{min-height:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-9{min-height:calc(var(--spacing) * 9)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-10{min-height:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-11{min-height:calc(var(--spacing) * 11)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-12{min-height:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-14{min-height:calc(var(--spacing) * 14)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-\[0\.6em\]{min-height:.6em}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-\[22rem\]{min-height:22rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-\[260px\]{min-height:260px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-\[300px\]{min-height:300px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-\[320px\]{min-height:320px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-h-\[420px\]{min-height:420px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-8{width:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-9{width:calc(var(--spacing) * 9)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-12{width:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-16{width:calc(var(--spacing) * 16)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-20{width:calc(var(--spacing) * 20)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-28{width:calc(var(--spacing) * 28)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-32{width:calc(var(--spacing) * 32)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-40{width:calc(var(--spacing) * 40)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-48{width:calc(var(--spacing) * 48)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-\[3px\]{width:3px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-\[22rem\]{width:22rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-\[30\%\]{width:30%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-\[58\%\]{width:58%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-\[78\%\]{width:78%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-\[84\%\]{width:84%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .w-full{width:100%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-2xl{max-width:var(--container-2xl)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-3xl{max-width:var(--container-3xl)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-4xl{max-width:var(--container-4xl)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-6xl{max-width:var(--container-6xl)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-\[9\.5rem\]{max-width:9.5rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-\[17\.5rem\]{max-width:17.5rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-\[34rem\]{max-width:34rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-\[60\%\]{max-width:60%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-\[85\%\]{max-width:85%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-\[92\%\]{max-width:92%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-lg{max-width:var(--container-lg)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-md{max-width:var(--container-md)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-sm{max-width:var(--container-sm)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .max-w-xl{max-width:var(--container-xl)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .min-w-0{min-width:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .flex-1{flex:1}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .shrink-0{flex-shrink:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-translate-x-1\/2{--guide-tw-translate-x:calc(calc(1 / 2 * 100%) * -1);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .-translate-y-1\/2{--guide-tw-translate-y:calc(calc(1 / 2 * 100%) * -1);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .translate-y-0\.5{--guide-tw-translate-y:calc(var(--spacing) * .5);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .translate-y-4{--guide-tw-translate-y:calc(var(--spacing) * 4);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .cursor-pointer{cursor:pointer}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .snap-x{scroll-snap-type:x var(--guide-tw-scroll-snap-strictness)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .snap-mandatory{--guide-tw-scroll-snap-strictness:mandatory}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .snap-start{scroll-snap-align:start}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .scroll-mt-24{scroll-margin-top:calc(var(--spacing) * 24)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .scroll-mt-32{scroll-margin-top:calc(var(--spacing) * 32)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .scroll-px-4{scroll-padding-inline:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .\[scrollbar-width\:none\]{scrollbar-width:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .list-disc{list-style-type:disc}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .list-none{list-style-type:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .grid-cols-\[auto_1fr\]{grid-template-columns:auto 1fr}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .flex-col{flex-direction:column}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .flex-wrap{flex-wrap:wrap}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .content-center{align-content:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .items-baseline{align-items:baseline}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .items-center{align-items:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .items-end{align-items:flex-end}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .items-start{align-items:flex-start}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .justify-between{justify-content:space-between}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .justify-center{justify-content:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .justify-end{justify-content:flex-end}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-1{gap:var(--spacing)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-1\.5{gap:calc(var(--spacing) * 1.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-2{gap:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-2\.5{gap:calc(var(--spacing) * 2.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-3{gap:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-4{gap:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-5{gap:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-8{gap:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-10{gap:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .gap-16{gap:calc(var(--spacing) * 16)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-1>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(var(--spacing) * var(--guide-tw-space-y-reverse));margin-block-end:calc(var(--spacing) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-1\.5>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 1.5) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 1.5) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-2>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 2) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 2) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-2\.5>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 2.5) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 2.5) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-3>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 3) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 3) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-4>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 4) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 4) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-5>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 5) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 5) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-6>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 6) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 6) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-8>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 8) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 8) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-10>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 10) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 10) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-y-12>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 12) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 12) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.-space-x-1\.5>:not(:last-child)){--guide-tw-space-x-reverse:0;margin-inline-start:calc(calc(var(--spacing) * -1.5) * var(--guide-tw-space-x-reverse));margin-inline-end:calc(calc(var(--spacing) * -1.5) * calc(1 - var(--guide-tw-space-x-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.-space-x-2>:not(:last-child)){--guide-tw-space-x-reverse:0;margin-inline-start:calc(calc(var(--spacing) * -2) * var(--guide-tw-space-x-reverse));margin-inline-end:calc(calc(var(--spacing) * -2) * calc(1 - var(--guide-tw-space-x-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.-space-x-3>:not(:last-child)){--guide-tw-space-x-reverse:0;margin-inline-start:calc(calc(var(--spacing) * -3) * var(--guide-tw-space-x-reverse));margin-inline-end:calc(calc(var(--spacing) * -3) * calc(1 - var(--guide-tw-space-x-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.space-x-3>:not(:last-child)){--guide-tw-space-x-reverse:0;margin-inline-start:calc(calc(var(--spacing) * 3) * var(--guide-tw-space-x-reverse));margin-inline-end:calc(calc(var(--spacing) * 3) * calc(1 - var(--guide-tw-space-x-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.divide-y>:not(:last-child)){--guide-tw-divide-y-reverse:0;border-bottom-style:var(--guide-tw-border-style);border-top-style:var(--guide-tw-border-style);border-top-width:calc(1px * var(--guide-tw-divide-y-reverse));border-bottom-width:calc(1px * calc(1 - var(--guide-tw-divide-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.divide-border>:not(:last-child)){border-color:var(--border)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.divide-white\/10>:not(:last-child)){border-color:#ffffff1a}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.divide-white\/10>:not(:last-child)){border-color:color-mix(in oklab, var(--color-white) 10%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.divide-white\/15>:not(:last-child)){border-color:#ffffff26}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.divide-white\/15>:not(:last-child)){border-color:color-mix(in oklab, var(--color-white) 15%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .truncate{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .overflow-hidden{overflow:hidden}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .overflow-x-auto{overflow-x:auto}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .overflow-x-clip{overflow-x:clip}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded{border-radius:.25rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-2xl{border-radius:var(--radius-2xl)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-3xl{border-radius:var(--radius-3xl)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-\[1\.2rem\]{border-radius:1.2rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-\[1\.6rem\]{border-radius:1.6rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-\[1\.75rem\]{border-radius:1.75rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-\[2\.4rem\]{border-radius:2.4rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-\[2rem\]{border-radius:2rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-full{border-radius:2147483647px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-lg{border-radius:var(--radius)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-md{border-radius:calc(var(--radius) - 2px)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-sm{border-radius:calc(var(--radius) - 4px)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-xl{border-radius:calc(var(--radius) + 4px)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-s{border-start-start-radius:.25rem;border-end-start-radius:.25rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-ss-sm{border-start-start-radius:calc(var(--radius) - 4px)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-e{border-start-end-radius:.25rem;border-end-end-radius:.25rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-se-sm{border-start-end-radius:calc(var(--radius) - 4px)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-t-2xl{border-top-left-radius:var(--radius-2xl);border-top-right-radius:var(--radius-2xl)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-t-xl{border-top-left-radius:calc(var(--radius) + 4px);border-top-right-radius:calc(var(--radius) + 4px)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-b-lg{border-bottom-right-radius:var(--radius);border-bottom-left-radius:var(--radius)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rounded-b-xl{border-bottom-right-radius:calc(var(--radius) + 4px);border-bottom-left-radius:calc(var(--radius) + 4px)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border{border-style:var(--guide-tw-border-style);border-width:1px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-0{border-style:var(--guide-tw-border-style);border-width:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-2{border-style:var(--guide-tw-border-style);border-width:2px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-\[4px\]{border-style:var(--guide-tw-border-style);border-width:4px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-\[5px\]{border-style:var(--guide-tw-border-style);border-width:5px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-\[7px\]{border-style:var(--guide-tw-border-style);border-width:7px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-y{border-block-style:var(--guide-tw-border-style);border-block-width:1px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-t{border-top-style:var(--guide-tw-border-style);border-top-width:1px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-t-2{border-top-style:var(--guide-tw-border-style);border-top-width:2px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-b{border-bottom-style:var(--guide-tw-border-style);border-bottom-width:1px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-b-0{border-bottom-style:var(--guide-tw-border-style);border-bottom-width:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-\[\#1d1d24\]{border-color:#1d1d24}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-\[\#2c2c36\]{border-color:#2c2c36}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-\[\#26262f\]{border-color:#26262f}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-\[\#ffd400\]{border-color:#ffd400}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-\[\#ffd400\]\/30{border-color:#ffd4004d;border-color:lab(86.7251% 4.3565 86.0662/.3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-border{border-color:var(--border)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-primary\/25{border-color:var(--primary)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-primary\/25{border-color:color-mix(in oklab, var(--primary) 25%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-white\/5{border-color:#ffffff0d}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-white\/5{border-color:color-mix(in oklab, var(--color-white) 5%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-white\/10{border-color:#ffffff1a}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-white\/10{border-color:color-mix(in oklab, var(--color-white) 10%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-white\/12{border-color:#ffffff1f}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-white\/12{border-color:color-mix(in oklab, var(--color-white) 12%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-white\/15{border-color:#ffffff26}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .border-white\/15{border-color:color-mix(in oklab, var(--color-white) 15%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#0b0b10\]{background-color:#0b0b10}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#0b131c\]{background-color:#0b131c}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#0e1621\]{background-color:#0e1621}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#1b1b1f\]{background-color:#1b1b1f}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#1c1c27\]{background-color:#1c1c27}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#1d6fb0\]{background-color:#1d6fb0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#1f2c3a\]\/55{background-color:#1f2c3a8c;background-color:lab(17.306% -2.33334 -10.8686/.55)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#1f2c3a\]\/90{background-color:#1f2c3ae6;background-color:lab(17.306% -2.33334 -10.8686/.9)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#2aabee\]{background-color:#2aabee}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#2b5278\]{background-color:#2b5278}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#3a3a46\]{background-color:#3a3a46}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#3ddc84\]{background-color:#3ddc84}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#111\]{background-color:#111}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#17212b\]{background-color:#17212b}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#182533\]{background-color:#182533}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#ffd400\]{background-color:#ffd400}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[\#ffd400\]\/\[0\.07\]{background-color:#ffd40012;background-color:lab(86.7251% 4.3565 86.0662/.07)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(80\%_120\%_at_0\%_0\%\,rgba\(42\,171\,238\,0\.22\)\,transparent_65\%\)\,\#0d1219\]{background-color:radial-gradient(80% 120% at 0% 0%,#2aabee38,transparent 65%),#0d1219}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(90\%_120\%_at_100\%_0\%\,rgba\(var\(--glow-color\)\,0\.16\)\,transparent_70\%\)\,\#101014\]{background-color:radial-gradient(90% 120% at 100% 0%,rgba(var(--glow-color),.16),transparent 70%),#101014}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[var\(--live\)\]{background-color:var(--live)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[var\(--tier-oro-solid\)\]{background-color:var(--tier-oro-solid)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-background{background-color:var(--background)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-background\/70{background-color:var(--background)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-background\/70{background-color:color-mix(in oklab, var(--background) 70%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-background\/80{background-color:var(--background)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-background\/80{background-color:color-mix(in oklab, var(--background) 80%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-background\/85{background-color:var(--background)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-background\/85{background-color:color-mix(in oklab, var(--background) 85%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-black{background-color:var(--color-black)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-card{background-color:var(--card)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-foreground{background-color:var(--foreground)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-primary{background-color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-primary\/15{background-color:var(--primary)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-primary\/15{background-color:color-mix(in oklab, var(--primary) 15%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-primary\/\[0\.07\]{background-color:var(--primary)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-primary\/\[0\.07\]{background-color:color-mix(in oklab, var(--primary) 7.0%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-success\/15{background-color:var(--success)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-success\/15{background-color:color-mix(in oklab, var(--success) 15%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-transparent{background-color:#0000}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white{background-color:var(--color-white)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/5{background-color:#ffffff0d}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/5{background-color:color-mix(in oklab, var(--color-white) 5%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/20{background-color:#fff3}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/20{background-color:color-mix(in oklab, var(--color-white) 20%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/25{background-color:#ffffff40}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/25{background-color:color-mix(in oklab, var(--color-white) 25%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/30{background-color:#ffffff4d}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/30{background-color:color-mix(in oklab, var(--color-white) 30%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/40{background-color:#fff6}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/40{background-color:color-mix(in oklab, var(--color-white) 40%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/70{background-color:#ffffffb3}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/70{background-color:color-mix(in oklab, var(--color-white) 70%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/90{background-color:#ffffffe6}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/90{background-color:color-mix(in oklab, var(--color-white) 90%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/\[0\.04\]{background-color:#ffffff0a}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/\[0\.04\]{background-color:color-mix(in oklab, var(--color-white) 4%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/\[0\.05\]{background-color:#ffffff0d}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-white\/\[0\.05\]{background-color:color-mix(in oklab, var(--color-white) 5%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[linear-gradient\(0deg\,var\(--card\)\,transparent_50\%\)\]{background-image:linear-gradient(0deg,var(--card),transparent 50%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[linear-gradient\(90deg\,rgba\(10\,10\,16\,0\.88\)_0\%\,rgba\(10\,10\,16\,0\.6\)_45\%\,rgba\(10\,10\,16\,0\.15\)_100\%\)\,linear-gradient\(0deg\,var\(--background\)_0\%\,transparent_35\%\)\]{background-image:linear-gradient(90deg,#0a0a10e0 0%,#0a0a1099 45%,#0a0a1026 100%),linear-gradient(0deg,var(--background) 0%,transparent 35%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[linear-gradient\(180deg\,\#0d1219_0\%\,transparent_35\%\)\]{background-image:linear-gradient(#0d1219 0%,#0000 35%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[linear-gradient\(180deg\,rgba\(10\,10\,16\,0\.1\)_0\%\,rgba\(10\,10\,16\,0\.6\)_45\%\,rgba\(10\,10\,16\,0\.95\)_85\%\)\]{background-image:linear-gradient(#0a0a101a 0%,#0a0a1099 45%,#0a0a10f2 85%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[linear-gradient\(180deg\,rgba\(10\,10\,16\,0\.1\)_0\%\,rgba\(10\,10\,16\,0\.55\)_45\%\,rgba\(10\,10\,16\,0\.96\)_78\%\)\]{background-image:linear-gradient(#0a0a101a 0%,#0a0a108c 45%,#0a0a10f5 78%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(60\%_80\%_at_85\%_20\%\,rgba\(var\(--glow-color\)\,0\.18\)\,transparent_70\%\)\]{background-image:radial-gradient(60% 80% at 85% 20%,rgba(var(--glow-color),.18),transparent 70%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(70\%_90\%_at_50\%_0\%\,rgba\(var\(--glow-color\)\,0\.18\)\,transparent_70\%\)\]{background-image:radial-gradient(70% 90% at 50% 0%,rgba(var(--glow-color),.18),transparent 70%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(70\%_100\%_at_50\%_0\%\,rgba\(42\,171\,238\,0\.35\)\,transparent_75\%\)\]{background-image:radial-gradient(70% 100% at 50% 0,#2aabee59,#0000 75%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(70\%_100\%_at_50\%_100\%\,rgba\(42\,171\,238\,0\.18\)\,transparent_70\%\)\]{background-image:radial-gradient(70% 100% at 50% 100%,#2aabee2e,#0000 70%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(circle_at_30\%_20\%\,rgba\(94\,181\,247\,0\.08\)\,transparent_60\%\)\]{background-image:radial-gradient(circle at 30% 20%,#5eb5f714,#0000 60%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(closest-side\,rgba\(42\,171\,238\,0\.28\)\,transparent\)\]{background-image:radial-gradient(closest-side,#2aabee47,#0000)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(closest-side\,rgba\(217\,31\,46\,0\.25\)\,transparent\)\]{background-image:radial-gradient(closest-side,#d91f2e40,#0000)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .bg-\[radial-gradient\(closest-side\,rgba\(var\(--glow-color\)\,0\.22\)\,transparent\)\]{background-image:radial-gradient(closest-side,rgba(var(--glow-color),.22),transparent)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .object-cover{object-fit:cover}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .object-\[50\%_25\%\]{object-position:50% 25%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .object-\[60\%_50\%\]{object-position:60% 50%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .p-2{padding:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .p-3{padding:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .p-3\.5{padding:calc(var(--spacing) * 3.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .p-4{padding:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .p-5{padding:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .p-6{padding:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .px-1{padding-inline:var(--spacing)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .px-2{padding-inline:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .px-2\.5{padding-inline:calc(var(--spacing) * 2.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .px-3{padding-inline:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .px-4{padding-inline:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .px-5{padding-inline:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .px-6{padding-inline:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .px-7{padding-inline:calc(var(--spacing) * 7)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-0\.5{padding-block:calc(var(--spacing) * .5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-1{padding-block:var(--spacing)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-1\.5{padding-block:calc(var(--spacing) * 1.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-2{padding-block:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-3{padding-block:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-4{padding-block:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-5{padding-block:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-10{padding-block:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .py-12{padding-block:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ps-5{padding-inline-start:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ps-10{padding-inline-start:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pe-\[34\%\]{padding-inline-end:34%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pt-0{padding-top:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pt-1{padding-top:var(--spacing)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pt-5{padding-top:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pt-8{padding-top:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pt-20{padding-top:calc(var(--spacing) * 20)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pb-2{padding-bottom:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pb-2\.5{padding-bottom:calc(var(--spacing) * 2.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pb-3{padding-bottom:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pb-5{padding-bottom:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pb-6{padding-bottom:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pb-8{padding-bottom:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .pb-10{padding-bottom:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-center{text-align:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-start{text-align:start}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .font-heading{font-family:var(--font-heading)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .font-mono{font-family:var(--font-figures), ui-monospace, "SFMono-Regular", monospace}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-2xl{font-size:var(--text-2xl);line-height:var(--guide-tw-leading,var(--text-2xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-3xl{font-size:var(--text-3xl);line-height:var(--guide-tw-leading,var(--text-3xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-4xl{font-size:var(--text-4xl);line-height:var(--guide-tw-leading,var(--text-4xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-5xl{font-size:var(--text-5xl);line-height:var(--guide-tw-leading,var(--text-5xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-6xl{font-size:var(--text-6xl);line-height:var(--guide-tw-leading,var(--text-6xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-base{font-size:var(--text-base);line-height:var(--guide-tw-leading,var(--text-base--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-lg{font-size:var(--text-lg);line-height:var(--guide-tw-leading,var(--text-lg--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-sm{font-size:var(--text-sm);line-height:var(--guide-tw-leading,var(--text-sm--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-xl{font-size:var(--text-xl);line-height:var(--guide-tw-leading,var(--text-xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-xs{font-size:var(--text-xs);line-height:var(--guide-tw-leading,var(--text-xs--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[9\.5px\]{font-size:9.5px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[9px\]{font-size:9px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[10\.5px\]{font-size:10.5px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[10px\]{font-size:10px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[11\.5px\]{font-size:11.5px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[11px\]{font-size:11px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[12\.5px\]{font-size:12.5px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[12px\]{font-size:12px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[13px\]{font-size:13px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[14px\]{font-size:14px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[15px\]{font-size:15px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[15rem\]{font-size:15rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[17px\]{font-size:17px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[clamp\(2\.5rem\,11vw\,3\.25rem\)\]{font-size:clamp(2.5rem,11vw,3.25rem)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .leading-\[0\.9\]{--guide-tw-leading:.9;line-height:.9}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .leading-\[0\.82\]{--guide-tw-leading:.82;line-height:.82}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .leading-\[0\.85\]{--guide-tw-leading:.85;line-height:.85}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .leading-\[0\.95\]{--guide-tw-leading:.95;line-height:.95}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .leading-none{--guide-tw-leading:1;line-height:1}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .leading-relaxed{--guide-tw-leading:var(--leading-relaxed);line-height:var(--leading-relaxed)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .leading-snug{--guide-tw-leading:var(--leading-snug);line-height:var(--leading-snug)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .leading-tight{--guide-tw-leading:var(--leading-tight);line-height:var(--leading-tight)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .font-black{--guide-tw-font-weight:var(--font-weight-black);font-weight:var(--font-weight-black)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .font-bold{--guide-tw-font-weight:var(--font-weight-bold);font-weight:var(--font-weight-bold)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .font-medium{--guide-tw-font-weight:var(--font-weight-medium);font-weight:var(--font-weight-medium)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .font-semibold{--guide-tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .tracking-\[0\.2em\]{--guide-tw-tracking:.2em;letter-spacing:.2em}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .tracking-\[0\.06em\]{--guide-tw-tracking:.06em;letter-spacing:.06em}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .tracking-\[0\.08em\]{--guide-tw-tracking:.08em;letter-spacing:.08em}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .tracking-\[0\.12em\]{--guide-tw-tracking:.12em;letter-spacing:.12em}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .tracking-\[0\.14em\]{--guide-tw-tracking:.14em;letter-spacing:.14em}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .tracking-wide{--guide-tw-tracking:var(--tracking-wide);letter-spacing:var(--tracking-wide)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .whitespace-normal{white-space:normal}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .whitespace-nowrap{white-space:nowrap}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[\#0b0b10\]{color:#0b0b10}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[\#5eb5f7\]{color:#5eb5f7}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[\#a9b8c6\]{color:#a9b8c6}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[\#a9c4dc\]{color:#a9c4dc}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[\#c5d0da\]{color:#c5d0da}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[\#d5e0ea\]{color:#d5e0ea}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-\[\#e8eef3\]{color:#e8eef3}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-background{color:var(--background)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-black{color:var(--color-black)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-black\/60{color:#0009}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-black\/60{color:color-mix(in oklab, var(--color-black) 60%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-black\/70{color:#000000b3}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-black\/70{color:color-mix(in oklab, var(--color-black) 70%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground,.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/60{color:var(--foreground)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/60{color:color-mix(in oklab, var(--foreground) 60%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/70{color:var(--foreground)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/70{color:color-mix(in oklab, var(--foreground) 70%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/75{color:var(--foreground)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/75{color:color-mix(in oklab, var(--foreground) 75%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/80{color:var(--foreground)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/80{color:color-mix(in oklab, var(--foreground) 80%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/85{color:var(--foreground)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/85{color:color-mix(in oklab, var(--foreground) 85%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/90{color:var(--foreground)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-foreground\/90{color:color-mix(in oklab, var(--foreground) 90%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-link{color:var(--link)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-muted-foreground{color:var(--muted-foreground)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-primary{color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-primary-foreground{color:var(--primary-foreground)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-primary\/\[0\.07\]{color:var(--primary)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-primary\/\[0\.07\]{color:color-mix(in oklab, var(--primary) 7.0%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-success{color:var(--success)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-white{color:var(--color-white)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-white\/70{color:#ffffffb3}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-white\/70{color:color-mix(in oklab, var(--color-white) 70%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-white\/80{color:#fffc}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .text-white\/80{color:color-mix(in oklab, var(--color-white) 80%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .uppercase{text-transform:uppercase}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .underline{text-decoration-line:underline}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .decoration-primary\/40{-webkit-text-decoration-color:var(--primary);-webkit-text-decoration-color:var(--primary);-webkit-text-decoration-color:var(--primary);text-decoration-color:var(--primary)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .decoration-primary\/40{-webkit-text-decoration-color:color-mix(in oklab, var(--primary) 40%, transparent);-webkit-text-decoration-color:color-mix(in oklab, var(--primary) 40%, transparent);-webkit-text-decoration-color:color-mix(in oklab, var(--primary) 40%, transparent);text-decoration-color:color-mix(in oklab, var(--primary) 40%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .underline-offset-4{text-underline-offset:4px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .opacity-0{opacity:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .opacity-90{opacity:.9}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .mix-blend-screen{mix-blend-mode:screen}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .shadow-\[0_18px_40px_-12px_rgba\(0\,0\,0\,0\.85\)\,0_0_0_1px_rgba\(255\,255\,255\,0\.08\)\]{--guide-tw-shadow:0 18px 40px -12px var(--guide-tw-shadow-color,#000000d9), 0 0 0 1px var(--guide-tw-shadow-color,#ffffff14);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .shadow-\[0_25px_50px_-15px_rgba\(0\,0\,0\,0\.85\)\]{--guide-tw-shadow:0 25px 50px -15px var(--guide-tw-shadow-color,#000000d9);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .shadow-\[0_25px_50px_-20px_rgba\(0\,0\,0\,0\.9\)\]{--guide-tw-shadow:0 25px 50px -20px var(--guide-tw-shadow-color,#000000e6);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .shadow-\[0_30px_60px_-30px_rgba\(0\,0\,0\,0\.8\)\]{--guide-tw-shadow:0 30px 60px -30px var(--guide-tw-shadow-color,#000c);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .shadow-\[0_40px_80px_-30px_rgba\(0\,0\,0\,0\.9\)\,inset_0_0_0_1px_rgba\(255\,255\,255\,0\.06\)\]{--guide-tw-shadow:0 40px 80px -30px var(--guide-tw-shadow-color,#000000e6), inset 0 0 0 1px var(--guide-tw-shadow-color,#ffffff0f);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .shadow-lg{--guide-tw-shadow:0 10px 15px -3px var(--guide-tw-shadow-color,#0000001a), 0 4px 6px -2px var(--guide-tw-shadow-color,#0000000d);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-1{--guide-tw-ring-shadow:var(--guide-tw-ring-inset, ) 0 0 0 calc(1px + var(--guide-tw-ring-offset-width)) var(--guide-tw-ring-color,currentcolor);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-4{--guide-tw-ring-shadow:var(--guide-tw-ring-inset, ) 0 0 0 calc(4px + var(--guide-tw-ring-offset-width)) var(--guide-tw-ring-color,currentcolor);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-\[3px\]{--guide-tw-ring-shadow:var(--guide-tw-ring-inset, ) 0 0 0 calc(3px + var(--guide-tw-ring-offset-width)) var(--guide-tw-ring-color,currentcolor);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-\[\#ffd400\]{--guide-tw-ring-color:#ffd400}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-card{--guide-tw-ring-color:var(--card)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-primary\/40{--guide-tw-ring-color:var(--primary)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-primary\/40{--guide-tw-ring-color:color-mix(in oklab, var(--primary) 40%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/5{--guide-tw-ring-color:#ffffff0d}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/5{--guide-tw-ring-color:color-mix(in oklab, var(--color-white) 5%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/10{--guide-tw-ring-color:#ffffff1a}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/10{--guide-tw-ring-color:color-mix(in oklab, var(--color-white) 10%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/15{--guide-tw-ring-color:#ffffff26}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/15{--guide-tw-ring-color:color-mix(in oklab, var(--color-white) 15%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/20{--guide-tw-ring-color:#fff3}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/20{--guide-tw-ring-color:color-mix(in oklab, var(--color-white) 20%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/25{--guide-tw-ring-color:#ffffff40}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-white\/25{--guide-tw-ring-color:color-mix(in oklab, var(--color-white) 25%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-offset-2{--guide-tw-ring-offset-width:2px;--guide-tw-ring-offset-shadow:var(--guide-tw-ring-inset, ) 0 0 0 var(--guide-tw-ring-offset-width) var(--guide-tw-ring-offset-color)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-offset-\[\#17212b\]{--guide-tw-ring-offset-color:#17212b}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-offset-card{--guide-tw-ring-offset-color:var(--card)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .blur-3xl{--guide-tw-blur:blur(var(--blur-3xl));filter:var(--guide-tw-blur, ) var(--guide-tw-brightness, ) var(--guide-tw-contrast, ) var(--guide-tw-grayscale, ) var(--guide-tw-hue-rotate, ) var(--guide-tw-invert, ) var(--guide-tw-saturate, ) var(--guide-tw-sepia, ) var(--guide-tw-drop-shadow, )}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .drop-shadow-\[0_12px_24px_rgba\(34\,158\,217\,0\.45\)\]{--guide-tw-drop-shadow-size:drop-shadow(0 12px 24px var(--guide-tw-drop-shadow-color,#229ed973));--guide-tw-drop-shadow:var(--guide-tw-drop-shadow-size);filter:var(--guide-tw-blur, ) var(--guide-tw-brightness, ) var(--guide-tw-contrast, ) var(--guide-tw-grayscale, ) var(--guide-tw-hue-rotate, ) var(--guide-tw-invert, ) var(--guide-tw-saturate, ) var(--guide-tw-sepia, ) var(--guide-tw-drop-shadow, )}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .backdrop-blur-md{--guide-tw-backdrop-blur:blur(var(--blur-md));-webkit-backdrop-filter:var(--guide-tw-backdrop-blur, ) var(--guide-tw-backdrop-brightness, ) var(--guide-tw-backdrop-contrast, ) var(--guide-tw-backdrop-grayscale, ) var(--guide-tw-backdrop-hue-rotate, ) var(--guide-tw-backdrop-invert, ) var(--guide-tw-backdrop-opacity, ) var(--guide-tw-backdrop-saturate, ) var(--guide-tw-backdrop-sepia, );backdrop-filter:var(--guide-tw-backdrop-blur, ) var(--guide-tw-backdrop-brightness, ) var(--guide-tw-backdrop-contrast, ) var(--guide-tw-backdrop-grayscale, ) var(--guide-tw-backdrop-hue-rotate, ) var(--guide-tw-backdrop-invert, ) var(--guide-tw-backdrop-opacity, ) var(--guide-tw-backdrop-saturate, ) var(--guide-tw-backdrop-sepia, )}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .backdrop-blur-xl{--guide-tw-backdrop-blur:blur(var(--blur-xl));-webkit-backdrop-filter:var(--guide-tw-backdrop-blur, ) var(--guide-tw-backdrop-brightness, ) var(--guide-tw-backdrop-contrast, ) var(--guide-tw-backdrop-grayscale, ) var(--guide-tw-backdrop-hue-rotate, ) var(--guide-tw-backdrop-invert, ) var(--guide-tw-backdrop-opacity, ) var(--guide-tw-backdrop-saturate, ) var(--guide-tw-backdrop-sepia, );backdrop-filter:var(--guide-tw-backdrop-blur, ) var(--guide-tw-backdrop-brightness, ) var(--guide-tw-backdrop-contrast, ) var(--guide-tw-backdrop-grayscale, ) var(--guide-tw-backdrop-hue-rotate, ) var(--guide-tw-backdrop-invert, ) var(--guide-tw-backdrop-opacity, ) var(--guide-tw-backdrop-saturate, ) var(--guide-tw-backdrop-sepia, )}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .transition-\[color\,background-color\,border-color\,box-shadow\,transform\]{transition-property:color,background-color,border-color,box-shadow,transform;transition-timing-function:var(--guide-tw-ease,var(--default-transition-timing-function));transition-duration:var(--guide-tw-duration,var(--default-transition-duration))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .transition-all{transition-property:all;transition-timing-function:var(--guide-tw-ease,var(--default-transition-timing-function));transition-duration:var(--guide-tw-duration,var(--default-transition-duration))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .transition-colors{transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--guide-tw-gradient-from,--guide-tw-gradient-via,--guide-tw-gradient-to;transition-timing-function:var(--guide-tw-ease,var(--default-transition-timing-function));transition-duration:var(--guide-tw-duration,var(--default-transition-duration))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .transition-shadow{transition-property:box-shadow;transition-timing-function:var(--guide-tw-ease,var(--default-transition-timing-function));transition-duration:var(--guide-tw-duration,var(--default-transition-duration))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .transition-transform{transition-property:transform,translate,scale,rotate;transition-timing-function:var(--guide-tw-ease,var(--default-transition-timing-function));transition-duration:var(--guide-tw-duration,var(--default-transition-duration))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .duration-200{--guide-tw-duration:.2s;transition-duration:.2s}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .duration-300{--guide-tw-duration:.3s;transition-duration:.3s}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .duration-500{--guide-tw-duration:.5s;transition-duration:.5s}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .outline-none{--guide-tw-outline-style:none;outline-style:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .select-none{-webkit-user-select:none;user-select:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .ring-inset{--guide-tw-ring-inset:inset}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):is([open],:popover-open,:open) .group-open\:rotate-45){rotate:45deg}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):is([open],:popover-open,:open) .group-open\:rotate-180){rotate:180deg}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):is([open],:popover-open,:open) .group-open\:text-primary){color:var(--primary)}
+@media (hover:hover){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:-translate-x-0\.5){--guide-tw-translate-x:calc(var(--spacing) * -.5);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:translate-x-0\.5){--guide-tw-translate-x:calc(var(--spacing) * .5);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:translate-x-1){--guide-tw-translate-x:var(--spacing);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:-translate-y-0\.5){--guide-tw-translate-y:calc(var(--spacing) * -.5);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:scale-105){--guide-tw-scale-x:105%;--guide-tw-scale-y:105%;--guide-tw-scale-z:105%;scale:var(--guide-tw-scale-x) var(--guide-tw-scale-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:scale-y-100){--guide-tw-scale-y:100%;scale:var(--guide-tw-scale-x) var(--guide-tw-scale-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:scale-\[1\.03\]){scale:1.03}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:text-dark-fg){color:var(--dark-fg)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:text-primary){color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:opacity-100){opacity:1}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .group-hover\:grayscale-0){--guide-tw-grayscale:grayscale(0%);filter:var(--guide-tw-blur, ) var(--guide-tw-brightness, ) var(--guide-tw-contrast, ) var(--guide-tw-grayscale, ) var(--guide-tw-hue-rotate, ) var(--guide-tw-invert, ) var(--guide-tw-saturate, ) var(--guide-tw-sepia, ) var(--guide-tw-drop-shadow, )}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar-group):has([data-size=lg]) .group-has-data-\[size\=lg\]\/avatar-group\:size-10){width:calc(var(--spacing) * 10);height:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar-group):has([data-size=sm]) .group-has-data-\[size\=sm\]\/avatar-group\:size-6){width:calc(var(--spacing) * 6);height:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/field):has([data-orientation=horizontal]) .group-has-\[\[data-orientation\=horizontal\]\]\/field\:text-balance){text-wrap:balance}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/input-group):has(>input) .group-has-\[\>input\]\/input-group\:pt-2\.5){padding-top:calc(var(--spacing) * 2.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/input-group):has(>input) .group-has-\[\>input\]\/input-group\:pb-2\.5){padding-bottom:calc(var(--spacing) * 2.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group)[data-disabled=true] .group-data-\[disabled\=true\]\:pointer-events-none){pointer-events:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group)[data-disabled=true] .group-data-\[disabled\=true\]\:opacity-50),.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/field)[data-disabled=true] .group-data-\[disabled\=true\]\/field\:opacity-50),.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/input-group)[data-disabled=true] .group-data-\[disabled\=true\]\/input-group\:opacity-50){opacity:.5}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=vertical] .group-data-\[orientation\=vertical\]\/tabs\:h-fit){height:fit-content}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=vertical] .group-data-\[orientation\=vertical\]\/tabs\:w-full){width:100%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=vertical] .group-data-\[orientation\=vertical\]\/tabs\:flex-col){flex-direction:column}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=vertical] .group-data-\[orientation\=vertical\]\/tabs\:justify-start){justify-content:flex-start}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar)[data-size=default] .group-data-\[size\=default\]\/avatar\:size-2\.5){width:calc(var(--spacing) * 2.5);height:calc(var(--spacing) * 2.5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/switch)[data-size=default] .group-data-\[size\=default\]\/switch\:size-4){width:calc(var(--spacing) * 4);height:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar)[data-size=lg] .group-data-\[size\=lg\]\/avatar\:size-3){width:calc(var(--spacing) * 3);height:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/alert-dialog-content)[data-size=sm] .group-data-\[size\=sm\]\/alert-dialog-content\:grid){display:grid}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/alert-dialog-content)[data-size=sm] .group-data-\[size\=sm\]\/alert-dialog-content\:grid-cols-2){grid-template-columns:repeat(2,minmax(0,1fr))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar)[data-size=sm] .group-data-\[size\=sm\]\/avatar\:size-2){width:calc(var(--spacing) * 2);height:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar)[data-size=sm] .group-data-\[size\=sm\]\/avatar\:text-xs){font-size:var(--text-xs);line-height:var(--guide-tw-leading,var(--text-xs--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/switch)[data-size=sm] .group-data-\[size\=sm\]\/switch\:size-3){width:calc(var(--spacing) * 3);height:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/stats)[data-surface=glass] .group-data-\[surface\=glass\]\/stats\:bg-black\/55){background-color:#0000008c}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/stats)[data-surface=glass] .group-data-\[surface\=glass\]\/stats\:bg-black\/55){background-color:color-mix(in oklab, var(--color-black) 55%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs-list)[data-variant=line] .group-data-\[variant\=line\]\/tabs-list\:bg-transparent){background-color:#0000}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/field-group)[data-variant=outline] .group-data-\[variant\=outline\]\/field-group\:-mb-2){margin-bottom:calc(var(--spacing) * -2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/drawer-content)[data-vaul-drawer-direction=bottom] .group-data-\[vaul-drawer-direction\=bottom\]\/drawer-content\:block){display:block}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/drawer-content)[data-vaul-drawer-direction=bottom] .group-data-\[vaul-drawer-direction\=bottom\]\/drawer-content\:text-center),.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/drawer-content)[data-vaul-drawer-direction=top] .group-data-\[vaul-drawer-direction\=top\]\/drawer-content\:text-center){text-align:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):checked~.peer-checked\:border-primary){border-color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):checked~.peer-checked\:bg-primary){background-color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):focus-visible~.peer-focus-visible\:ring-2){--guide-tw-ring-shadow:var(--guide-tw-ring-inset, ) 0 0 0 calc(2px + var(--guide-tw-ring-offset-width)) var(--guide-tw-ring-color,currentcolor);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):focus-visible~.peer-focus-visible\:ring-foreground){--guide-tw-ring-color:var(--foreground)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):focus-visible~.peer-focus-visible\:ring-offset-2){--guide-tw-ring-offset-width:2px;--guide-tw-ring-offset-shadow:var(--guide-tw-ring-inset, ) 0 0 0 var(--guide-tw-ring-offset-width) var(--guide-tw-ring-offset-color)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):focus-visible~.peer-focus-visible\:ring-offset-background){--guide-tw-ring-offset-color:var(--background)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):disabled~.peer-disabled\:cursor-not-allowed){cursor:not-allowed}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):disabled~.peer-disabled\:opacity-50){opacity:.5}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .marker\:hidden ::marker{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .marker\:hidden::marker{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .marker\:hidden ::-webkit-details-marker{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .marker\:hidden::-webkit-details-marker{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .marker\:text-primary ::marker{color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .marker\:text-primary::marker{color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .marker\:text-primary ::-webkit-details-marker{color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .marker\:text-primary::-webkit-details-marker{color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=horizontal] .group-data-\[orientation\=horizontal\]\/tabs\:after\:inset-x-0):after{content:var(--guide-tw-content);inset-inline:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=horizontal] .group-data-\[orientation\=horizontal\]\/tabs\:after\:bottom-\[-5px\]):after{content:var(--guide-tw-content);bottom:-5px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=horizontal] .group-data-\[orientation\=horizontal\]\/tabs\:after\:h-0\.5):after{content:var(--guide-tw-content);height:calc(var(--spacing) * .5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=vertical] .group-data-\[orientation\=vertical\]\/tabs\:after\:inset-y-0):after{content:var(--guide-tw-content);inset-block:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=vertical] .group-data-\[orientation\=vertical\]\/tabs\:after\:-right-1):after{content:var(--guide-tw-content);right:calc(var(--spacing) * -1)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs)[data-orientation=vertical] .group-data-\[orientation\=vertical\]\/tabs\:after\:w-0\.5):after{content:var(--guide-tw-content);width:calc(var(--spacing) * .5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .last\:border-b-0:last-child{border-bottom-style:var(--guide-tw-border-style);border-bottom-width:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .target\:ring-2:target{--guide-tw-ring-shadow:var(--guide-tw-ring-inset, ) 0 0 0 calc(2px + var(--guide-tw-ring-offset-width)) var(--guide-tw-ring-color,currentcolor);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .target\:ring-primary:target{--guide-tw-ring-color:var(--primary)}
+@media (hover:hover){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:border-white\/25:hover{border-color:#ffffff40}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:border-white\/25:hover{border-color:color-mix(in oklab, var(--color-white) 25%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:bg-\[\#e8f4fb\]:hover{background-color:#e8f4fb}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:bg-brand-light:hover{background-color:var(--brand-light)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:bg-muted:hover{background-color:var(--muted)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:bg-white:hover{background-color:var(--color-white)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:bg-white\/5:hover{background-color:#ffffff0d}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:bg-white\/5:hover{background-color:color-mix(in oklab, var(--color-white) 5%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:bg-white\/\[0\.08\]:hover{background-color:#ffffff14}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:bg-white\/\[0\.08\]:hover{background-color:color-mix(in oklab, var(--color-white) 8%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:text-link-hover:hover{color:var(--link-hover)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:text-primary:hover{color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:no-underline:hover{text-decoration-line:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:decoration-primary:hover{-webkit-text-decoration-color:var(--primary);-webkit-text-decoration-color:var(--primary);-webkit-text-decoration-color:var(--primary);text-decoration-color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:ring-primary:hover,.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:ring-primary\/60:hover{--guide-tw-ring-color:var(--primary)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .hover\:ring-primary\/60:hover{--guide-tw-ring-color:color-mix(in oklab, var(--primary) 60%, transparent)}
+}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:border-ring:focus-visible{border-color:var(--ring)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:ring-2:focus-visible{--guide-tw-ring-shadow:var(--guide-tw-ring-inset, ) 0 0 0 calc(2px + var(--guide-tw-ring-offset-width)) var(--guide-tw-ring-color,currentcolor);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:ring-\[3px\]:focus-visible{--guide-tw-ring-shadow:var(--guide-tw-ring-inset, ) 0 0 0 calc(3px + var(--guide-tw-ring-offset-width)) var(--guide-tw-ring-color,currentcolor);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:ring-foreground:focus-visible{--guide-tw-ring-color:var(--foreground)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:ring-ring\/50:focus-visible{--guide-tw-ring-color:var(--ring)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:ring-ring\/50:focus-visible{--guide-tw-ring-color:color-mix(in oklab, var(--ring) 50%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:ring-offset-2:focus-visible{--guide-tw-ring-offset-width:2px;--guide-tw-ring-offset-shadow:var(--guide-tw-ring-inset, ) 0 0 0 var(--guide-tw-ring-offset-width) var(--guide-tw-ring-offset-color)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:ring-offset-background:focus-visible{--guide-tw-ring-offset-color:var(--background)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:outline-2:focus-visible{outline-style:var(--guide-tw-outline-style);outline-width:2px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:outline-offset-4:focus-visible{outline-offset:4px}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .focus-visible\:outline-primary:focus-visible{outline-color:var(--primary)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .disabled\:pointer-events-none:disabled{pointer-events:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .disabled\:opacity-50:disabled{opacity:.5}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .has-\[\>svg\]\:px-4:has(>svg){padding-inline:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .aria-invalid\:border-destructive[aria-invalid=true]{border-color:var(--destructive)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .aria-invalid\:ring-destructive\/20[aria-invalid=true]{--guide-tw-ring-color:var(--destructive)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .aria-invalid\:ring-destructive\/20[aria-invalid=true]{--guide-tw-ring-color:color-mix(in oklab, var(--destructive) 20%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:data-\[slot\=alert-description\]\:text-destructive\/90>*)[data-slot=alert-description]{color:var(--destructive)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:data-\[slot\=alert-description\]\:text-destructive\/90>*)[data-slot=alert-description]{color:color-mix(in oklab, var(--destructive) 90%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:data-\[slot\=avatar\]\:ring-2>*)[data-slot=avatar]{--guide-tw-ring-shadow:var(--guide-tw-ring-inset, ) 0 0 0 calc(2px + var(--guide-tw-ring-offset-width)) var(--guide-tw-ring-color,currentcolor);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:data-\[slot\=avatar\]\:ring-background>*)[data-slot=avatar]{--guide-tw-ring-color:var(--background)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:data-\[slot\=select-value\]\:line-clamp-1>*)[data-slot=select-value]{-webkit-line-clamp:1;-webkit-box-orient:vertical;display:-webkit-box;overflow:hidden}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:data-\[slot\=select-value\]\:flex>*)[data-slot=select-value]{display:flex}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:data-\[slot\=select-value\]\:items-center>*)[data-slot=select-value]{align-items:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:data-\[slot\=select-value\]\:gap-2>*)[data-slot=select-value]{gap:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs-list)[data-variant=default] .group-data-\[variant\=default\]\/tabs-list\:data-\[state\=active\]\:shadow-sm)[data-state=active]{--guide-tw-shadow:0 1px 2px var(--guide-tw-shadow-color,#0000000d);box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs-list)[data-variant=line] .group-data-\[variant\=line\]\/tabs-list\:data-\[state\=active\]\:bg-transparent)[data-state=active]{background-color:#0000}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs-list)[data-variant=line] .group-data-\[variant\=line\]\/tabs-list\:data-\[state\=active\]\:shadow-none)[data-state=active]{--guide-tw-shadow:0 0 #0000;box-shadow:var(--guide-tw-inset-shadow), var(--guide-tw-inset-ring-shadow), var(--guide-tw-ring-offset-shadow), var(--guide-tw-ring-shadow), var(--guide-tw-shadow)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs-list)[data-variant=line] .group-data-\[variant\=line\]\/tabs-list\:data-\[state\=active\]\:after\:opacity-100)[data-state=active]:after{content:var(--guide-tw-content);opacity:1}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .data-\[state\=closed\]\:hidden[data-state=closed]{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .data-\[state\=closed\]\:animate-accordion-up[data-state=closed]{animation:.2s ease-out guide-accordion-up}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .data-\[state\=open\]\:animate-accordion-down[data-state=open]{animation:.2s ease-out guide-accordion-down}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .data-\[state\=open\]\:ring-primary\/50[data-state=open]{--guide-tw-ring-color:var(--primary)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .data-\[state\=open\]\:ring-primary\/50[data-state=open]{--guide-tw-ring-color:color-mix(in oklab, var(--primary) 50%, transparent)}
+}
+@media (min-width:40rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:end-2{inset-inline-end:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:-mx-6{margin-inline:calc(var(--spacing) * -6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:flex{display:flex}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:size-28{width:calc(var(--spacing) * 28);height:calc(var(--spacing) * 28)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:h-12{height:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:max-w-\[20rem\]{max-width:20rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:max-w-none{max-width:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:scroll-px-6{scroll-padding-inline:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:flex-row{flex-direction:row}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:items-center{align-items:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:justify-between{justify-content:space-between}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:gap-3{gap:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:gap-4{gap:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.sm\:space-y-0>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.sm\:space-y-3>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 3) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 3) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.sm\:space-y-4>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 4) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 4) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.sm\:space-y-6>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 6) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 6) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.sm\:space-x-2>:not(:last-child)){--guide-tw-space-x-reverse:0;margin-inline-start:calc(calc(var(--spacing) * 2) * var(--guide-tw-space-x-reverse));margin-inline-end:calc(calc(var(--spacing) * 2) * calc(1 - var(--guide-tw-space-x-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:p-6{padding:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:px-6{padding-inline:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:py-3{padding-block:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:pe-\[34\%\]{padding-inline-end:34%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .sm\:pb-14{padding-bottom:calc(var(--spacing) * 14)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/alert-dialog-content)[data-size=default] .sm\:group-data-\[size\=default\]\/alert-dialog-content\:row-span-2){grid-row:span 2/span 2}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/alert-dialog-content)[data-size=default] .sm\:group-data-\[size\=default\]\/alert-dialog-content\:place-items-start){place-items:start}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/alert-dialog-content)[data-size=default] .sm\:group-data-\[size\=default\]\/alert-dialog-content\:text-left){text-align:left}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/alert-dialog-content):has([data-slot=alert-dialog-media]) :is(:where(.group\/alert-dialog-content)[data-size=default] .sm\:group-data-\[size\=default\]\/alert-dialog-content\:group-has-data-\[slot\=alert-dialog-media\]\/alert-dialog-content\:col-start-2)){grid-column-start:2}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/alert-dialog-content)[data-size=default] .sm\:group-data-\[size\=default\]\/alert-dialog-content\:has-data-\[slot\=alert-dialog-media\]\:grid-rows-\[auto_1fr\]):has([data-slot=alert-dialog-media]){grid-template-rows:auto 1fr}
+}
+@media (min-width:48rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:mx-0{margin-inline:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:mt-4{margin-top:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:mt-6{margin-top:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:mt-7{margin-top:calc(var(--spacing) * 7)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:mt-10{margin-top:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:mt-12{margin-top:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:grid{display:grid}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:size-20{width:calc(var(--spacing) * 20);height:calc(var(--spacing) * 20)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:w-auto{width:auto}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:grid-cols-\[1\.2fr_0\.8fr\]{grid-template-columns:1.2fr .8fr}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:grid-cols-\[minmax\(0\,0\.9fr\)_minmax\(0\,1\.1fr\)\]{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:flex-row{flex-direction:row}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:items-center{align-items:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:items-stretch{align-items:stretch}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:justify-between{justify-content:space-between}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:gap-6{gap:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:gap-8{gap:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:gap-20{gap:calc(var(--spacing) * 20)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.md\:space-y-0>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.md\:space-y-5>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 5) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 5) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.md\:space-y-14>:not(:last-child)){--guide-tw-space-y-reverse:0;margin-block-start:calc(calc(var(--spacing) * 14) * var(--guide-tw-space-y-reverse));margin-block-end:calc(calc(var(--spacing) * 14) * calc(1 - var(--guide-tw-space-y-reverse)))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:overflow-visible{overflow:visible}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:p-8{padding:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:p-10{padding:calc(var(--spacing) * 10)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:px-0{padding-inline:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:px-7{padding-inline:calc(var(--spacing) * 7)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:py-6{padding-block:calc(var(--spacing) * 6)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:py-16{padding-block:calc(var(--spacing) * 16)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:py-20{padding-block:calc(var(--spacing) * 20)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:py-24{padding-block:calc(var(--spacing) * 24)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:ps-12{padding-inline-start:calc(var(--spacing) * 12)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:pt-40{padding-top:calc(var(--spacing) * 40)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:pb-0{padding-bottom:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:pb-28{padding-bottom:calc(var(--spacing) * 28)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-3xl{font-size:var(--text-3xl);line-height:var(--guide-tw-leading,var(--text-3xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-4xl{font-size:var(--text-4xl);line-height:var(--guide-tw-leading,var(--text-4xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-5xl{font-size:var(--text-5xl);line-height:var(--guide-tw-leading,var(--text-5xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-6xl{font-size:var(--text-6xl);line-height:var(--guide-tw-leading,var(--text-6xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-7xl{font-size:var(--text-7xl);line-height:var(--guide-tw-leading,var(--text-7xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-base{font-size:var(--text-base);line-height:var(--guide-tw-leading,var(--text-base--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-sm{font-size:var(--text-sm);line-height:var(--guide-tw-leading,var(--text-sm--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-xl{font-size:var(--text-xl);line-height:var(--guide-tw-leading,var(--text-xl--line-height))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-\[1\.75rem\]{font-size:1.75rem}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:text-\[clamp\(3rem\,10vw\,7rem\)\]{font-size:clamp(3rem,10vw,7rem)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .md\:leading-\[0\.82\]{--guide-tw-leading:.82;line-height:.82}
+}
+@media (min-width:64rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:sticky{position:sticky}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:top-28{top:calc(var(--spacing) * 28)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:order-1{order:1}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:order-2{order:2}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:block{display:block}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:hidden{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:min-h-full{min-height:100%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:grid-cols-\[0\.8fr_1\.2fr\]{grid-template-columns:.8fr 1.2fr}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:grid-cols-\[0\.9fr_1\.1fr\]{grid-template-columns:.9fr 1.1fr}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:grid-cols-\[1\.1fr_0\.9fr\]{grid-template-columns:1.1fr .9fr}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:grid-cols-\[1fr_1\.05fr\]{grid-template-columns:1fr 1.05fr}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:grid-cols-\[1fr_1fr\]{grid-template-columns:1fr 1fr}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:gap-16{gap:calc(var(--spacing) * 16)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:self-start{align-self:flex-start}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:bg-\[linear-gradient\(90deg\,\#0d1219_0\%\,transparent_40\%\)\]{background-image:linear-gradient(90deg,#0d1219 0%,#0000 40%)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .lg\:bg-\[linear-gradient\(270deg\,var\(--card\)\,transparent_45\%\)\]{background-image:linear-gradient(270deg,var(--card),transparent 45%)}
+}
+@media (min-width:80rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .xl\:end-\[9\%\]{inset-inline-end:9%}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .xl\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rtl\:-scale-x-100:where(:is(:lang(ae),:lang(ar),:lang(arc),:lang(bcc),:lang(bqi),:lang(ckb),:lang(dv),:lang(fa),:lang(glk),:lang(he),:lang(ku),:lang(mzn),:lang(nqo),:lang(pnb),:lang(ps),:lang(sd),:lang(ug),:lang(ur),:lang(yi)),[dir=rtl],[dir=rtl] *){--guide-tw-scale-x:calc(100% * -1);scale:var(--guide-tw-scale-x) var(--guide-tw-scale-y)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rtl\:rotate-180:where(:is(:lang(ae),:lang(ar),:lang(arc),:lang(bcc),:lang(bqi),:lang(ckb),:lang(dv),:lang(fa),:lang(glk),:lang(he),:lang(ku),:lang(mzn),:lang(nqo),:lang(pnb),:lang(ps),:lang(sd),:lang(ug),:lang(ur),:lang(yi)),[dir=rtl],[dir=rtl] *){rotate:180deg}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.rtl\:space-x-reverse:where(:is(:lang(ae),:lang(ar),:lang(arc),:lang(bcc),:lang(bqi),:lang(ckb),:lang(dv),:lang(fa),:lang(glk),:lang(he),:lang(ku),:lang(mzn),:lang(nqo),:lang(pnb),:lang(ps),:lang(sd),:lang(ug),:lang(ur),:lang(yi)),[dir=rtl],[dir=rtl] *)>:not(:last-child)){--guide-tw-space-x-reverse:1}
+@media (hover:hover){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group):hover .rtl\:group-hover\:-translate-x-0\.5:where(:is(:lang(ae),:lang(ar),:lang(arc),:lang(bcc),:lang(bqi),:lang(ckb),:lang(dv),:lang(fa),:lang(glk),:lang(he),:lang(ku),:lang(mzn),:lang(nqo),:lang(pnb),:lang(ps),:lang(sd),:lang(ug),:lang(ur),:lang(yi)),[dir=rtl],[dir=rtl] *)){--guide-tw-translate-x:calc(var(--spacing) * -.5);translate:var(--guide-tw-translate-x) var(--guide-tw-translate-y)}
+}
+@media (min-width:64rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .rtl\:lg\:bg-\[linear-gradient\(270deg\,\#0d1219_0\%\,transparent_40\%\)\]:where(:is(:lang(ae),:lang(ar),:lang(arc),:lang(bcc),:lang(bqi),:lang(ckb),:lang(dv),:lang(fa),:lang(glk),:lang(he),:lang(ku),:lang(mzn),:lang(nqo),:lang(pnb),:lang(ps),:lang(sd),:lang(ug),:lang(ur),:lang(yi)),[dir=rtl],[dir=rtl] *){background-image:linear-gradient(270deg,#0d1219 0%,#0000 40%)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .dark\:aria-invalid\:ring-destructive\/40:is(.dark *)[aria-invalid=true]{--guide-tw-ring-color:var(--destructive)}
+@supports (color:color-mix(in lab, red, red)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .dark\:aria-invalid\:ring-destructive\/40:is(.dark *)[aria-invalid=true]{--guide-tw-ring-color:color-mix(in oklab, var(--destructive) 40%, transparent)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs-list)[data-variant=line] .dark\:group-data-\[variant\=line\]\/tabs-list\:data-\[state\=active\]\:border-transparent:is(.dark *))[data-state=active]{border-color:#0000}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/tabs-list)[data-variant=line] .dark\:group-data-\[variant\=line\]\/tabs-list\:data-\[state\=active\]\:bg-transparent:is(.dark *))[data-state=active]{background-color:#0000}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .\[\&_svg\]\:pointer-events-none svg{pointer-events:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .\[\&_svg\]\:shrink-0 svg{flex-shrink:0}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .\[\&_svg\:not\(\[class\*\=\'size-\'\]\)\]\:size-4 svg:not([class*=size-]){width:calc(var(--spacing) * 4);height:calc(var(--spacing) * 4)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .\[\&\:\:-webkit-details-marker\]\:hidden::-webkit-details-marker{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .\[\&\:\:-webkit-scrollbar\]\:hidden::-webkit-scrollbar{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:\[span\]\:last\:flex>*):is(span):last-child{display:flex}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:\[span\]\:last\:items-center>*):is(span):last-child{align-items:center}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:\[span\]\:last\:gap-2>*):is(span):last-child{gap:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.data-\[variant\=destructive\]\:\*\:\[svg\]\:text-destructive\![data-variant=destructive]>*):is(svg){color:var(--destructive)!important}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\*\:\[svg\:not\(\[class\*\=\'size-\'\]\)\]\:size-8>*):is(svg:not([class*=size-])){width:calc(var(--spacing) * 8);height:calc(var(--spacing) * 8)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.has-\[\>\[data-slot\=field-content\]\]\:\[\&\>\[role\=checkbox\]\,\[role\=radio\]\]\:mt-px:has(>[data-slot=field-content])>[role=checkbox],.has-\[\>\[data-slot\=field-content\]\]\:\[\&\>\[role\=checkbox\]\,\[role\=radio\]\]\:mt-px:has(>[data-slot=field-content]) [role=radio]){margin-top:1px}
+@container field-group (min-width:28rem){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(.\@md\/field-group\:has-\[\>\[data-slot\=field-content\]\]\:\[\&\>\[role\=checkbox\]\,\[role\=radio\]\]\:mt-px:has(>[data-slot=field-content])>[role=checkbox],.\@md\/field-group\:has-\[\>\[data-slot\=field-content\]\]\:\[\&\>\[role\=checkbox\]\,\[role\=radio\]\]\:mt-px:has(>[data-slot=field-content]) [role=radio]){margin-top:1px}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):checked~.peer-checked\:\[\&\>span\]\:opacity-100)>span{opacity:1}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar-group):has([data-size=lg]) .group-has-data-\[size\=lg\]\/avatar-group\:\[\&\>svg\]\:size-5)>svg{width:calc(var(--spacing) * 5);height:calc(var(--spacing) * 5)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar-group):has([data-size=sm]) .group-has-data-\[size\=sm\]\/avatar-group\:\[\&\>svg\]\:size-3)>svg{width:calc(var(--spacing) * 3);height:calc(var(--spacing) * 3)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar)[data-size=default] .group-data-\[size\=default\]\/avatar\:\[\&\>svg\]\:size-2)>svg,.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar)[data-size=lg] .group-data-\[size\=lg\]\/avatar\:\[\&\>svg\]\:size-2)>svg{width:calc(var(--spacing) * 2);height:calc(var(--spacing) * 2)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.group\/avatar)[data-size=sm] .group-data-\[size\=sm\]\/avatar\:\[\&\>svg\]\:hidden)>svg{display:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference :is(:where(.peer):checked~.peer-checked\:\[\&\>svg\]\:opacity-100)>svg{opacity:1}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .\[\&\[data-state\=open\]\>svg\]\:rotate-180[data-state=open]>svg{rotate:180deg}
+@keyframes guide-float{0%{transform:translateY(0)rotate(0)}50%{transform:translateY(-10px)rotate(3deg)}to{transform:translateY(0)rotate(0)}}
+@keyframes guide-blob{0%{transform:translate(0)scale(1)}33%{transform:translate(30px,-50px)scale(1.1)}66%{transform:translate(-20px,20px)scale(.9)}to{transform:translate(0)scale(1)}}
+@keyframes guide-scrollDown{0%{opacity:1;transform:translateY(0)}40%{opacity:1}80%{opacity:0;transform:translateY(6px)}to{opacity:0;transform:translateY(0)}}
+@keyframes guide-gradient{0%{background-position:0%}50%{background-position:100%}to{background-position:0%}}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference .tnum{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+@keyframes guide-breathe{0%,to{box-shadow:0 0 0 0 rgba(var(--glow-warning), 0)}50%{box-shadow:0 0 14px 2px rgba(var(--glow-warning), .18)}}
+@keyframes guide-breathe-brand{0%,to{box-shadow:0 0 0 0 rgba(var(--glow-color), 0)}50%{box-shadow:0 0 16px 2px rgba(var(--glow-color), .16)}}
+@keyframes guide-milestone-glow{0%,to{box-shadow:0 0 10px rgba(var(--glow-color), .12), inset 0 0 0 #fff0}50%{box-shadow:0 0 24px rgba(var(--glow-color), .34), inset 0 0 12px #ffffff14}}
+@keyframes guide-milestone-spark{0%,72%,to{opacity:.35;transform:scale(.7)rotate(-12deg)}82%{opacity:1;transform:scale(1.15)rotate(8deg)}}
+@keyframes guide-milestone-shine-sweep{0%,64%{opacity:0;transform:translate(-170%)skew(-18deg)}70%{opacity:.8}86%,to{opacity:0;transform:translate(190%)skew(-18deg)}}
+@keyframes guide-aurora-drift{0%{opacity:.55;transform:translate(-4%,-2%)scale(1)}33%{opacity:.8;transform:translate(3%,4%)scale(1.08)}66%{opacity:.6;transform:translate(-2%,2%)scale(.96)}to{opacity:.55;transform:translate(-4%,-2%)scale(1)}}
+@keyframes guide-shine-sweep{0%{transform:translate(-120%)skew(-18deg)}18%{transform:translate(240%)skew(-18deg)}to{transform:translate(240%)skew(-18deg)}}
+@keyframes guide-tick-flash{0%{color:var(--brand);text-shadow:0 0 12px rgba(var(--glow-color), .5)}to{color:inherit;text-shadow:none}}
+@keyframes guide-live-ping{0%{opacity:.7;transform:scale(1)}70%,to{opacity:0;transform:scale(2.4)}}
+@keyframes guide-ticker-scroll{0%{transform:translate(100vw)}to{transform:translate(-100%)}}
+@keyframes guide-pulse-glow{0%,to{opacity:1;box-shadow:0 0 0 0 rgba(var(--glow-color), .4)}50%{opacity:.8;box-shadow:0 0 0 8px rgba(var(--glow-color), 0)}}
+@keyframes guide-gradient-shift{0%{background-position:0%}50%{background-position:100%}to{background-position:0%}}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{--radius:.625rem;--brand:#c6f135;--brand-light:#d8ff5a;--brand-secondary:#a3e635;--brand-secondary-light:#bef264;--brand-accent:#c6f135;--brand-accent-light:#d8ff5a;--brand-gradient-start:#c6f135;--brand-gradient-mid:#a3e635;--brand-gradient-end:#84cc16;--background:#0a0a10;--foreground:#f4f2ee;--card:#13131b;--card-foreground:#f4f2ee;--popover:#1c1c27;--popover-foreground:#f4f2ee;--primary:#c6f135;--primary-foreground:#0a0a10;--secondary:#1c1c27;--secondary-foreground:#f4f2ee;--muted:#1c1c27;--muted-foreground:#aeabbc;--accent:#282836;--accent-foreground:#f4f2ee;--destructive:#ff7a82;--success:#7ce38f;--warning:#f2c14e;--border-subtle:#262633;--border:#3a3a4a;--border-strong:#77758a;--input:#77758a;--ring:#c6f135;--link:#d8ff5a;--link-hover:#e6ff8f;--dark-bg:var(--background);--dark-fg:var(--foreground);--dark-muted:var(--muted-foreground);--dark-card:var(--card);--dark-card-solid:var(--card);--dark-border:var(--border);--dark-elevated:#1c1c27;--glow-color:198, 241, 53;--glow-secondary:163, 230, 53;--glow-success:198, 241, 53;--glow-danger:239, 68, 68;--glow-warning:234, 179, 8;--glow-green:34, 197, 94;--chart-profit:#c6f135;--chart-profit-end:#a3e635;--chart-positive:#7ce38f;--chart-negative:#ff7a82;--chart-neutral:#57534e;--font-size-xs:.75rem;--font-size-sm:.8125rem;--font-size-base:.875rem;--font-size-lg:1rem;--font-size-xl:1.125rem;--font-size-2xl:1.5rem;--font-size-3xl:2rem;--space-card:1.25rem;--card-pad:1rem;--card-gap:1rem;--card-radius:1.25rem;--space-section:2rem;--space-page:1rem;--space-page-desktop:2rem;--nav-height:3.5rem;--bottom-nav-height:4rem;--fab-size:3.25rem;--sidebar-width:16rem;--sidebar:#13131b;--sidebar-foreground:#f4f2ee;--sidebar-primary:#c6f135;--sidebar-primary-foreground:#0a0a10;--sidebar-accent:#1c1c27;--sidebar-accent-foreground:#f4f2ee;--sidebar-border:#3a3a4a;--sidebar-ring:#c6f135}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}
+@supports (padding:max(0px)){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{padding-left:env(safe-area-inset-left,0);padding-right:env(safe-area-inset-right,0)}
+}
+@media (hover:none) and (pointer:coarse){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(button,[role=button],[role=tab],[role=radio],summary){-webkit-user-select:none;user-select:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(.mobile-bottom-nav,.navbar-safe-area,.public-bottom-bar) a{-webkit-touch-callout:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(button,[role=button],[role=tab],[role=radio]):not(:disabled):active{filter:brightness(.92)}
+}
+@media (max-width:1023px){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{scroll-padding-bottom:calc(var(--bottom-nav-height) + env(safe-area-inset-bottom,0px) + 1rem)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference :where(a,button,input,select,textarea,[tabindex]:not([tabindex="-1"])){scroll-margin-bottom:calc(var(--bottom-nav-height) + env(safe-area-inset-bottom,0px) + 1rem)}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{--public-bottom-offset:calc(var(--bottom-nav-height) + env(safe-area-inset-bottom,0px))}
+@media (orientation:landscape) and (max-height:500px){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{--bottom-nav-height:3rem;--public-bottom-offset:0px}
+}
+@media (min-width:1024px){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{--public-bottom-offset:0px}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .public-bottom-bar{bottom:var(--public-bottom-offset);padding-left:max(.75rem, env(safe-area-inset-left,0px));padding-right:max(.75rem, env(safe-area-inset-right,0px))}
+@media (orientation:landscape) and (max-height:500px){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .public-bottom-bar{padding-bottom:calc(.75rem + env(safe-area-inset-bottom,0px))}
+}
+@media (prefers-reduced-motion:reduce){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference,.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference *,.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference:before,.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference *:before,.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference:after,.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference *:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference input[type=date]{-webkit-appearance:none}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{--live:#d91f2e;--tier-leyenda:conic-gradient(from 120deg, #c6f135, #7cf2c8, #9d8cff, #ff8ad8, #ffe27a, #c6f135);--tier-maestro:linear-gradient(160deg, #efe6ff, #9d7bff 45%, #45288f);--tier-oro:linear-gradient(160deg, #fff3c4, #e0b64e 45%, #8a6418);--tier-plata:linear-gradient(160deg, #fff, #bfc4d0 45%, #6e7585);--tier-base:linear-gradient(160deg, #4a4a5c, #262633);--tier-leyenda-solid:#c6f135;--tier-maestro-solid:#b79cff;--tier-oro-solid:#e8c35a;--tier-plata-solid:#d3d7e0;--tier-base-solid:#3a3a4a}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .font-display{font-family:var(--font-heading);text-transform:uppercase;letter-spacing:0;font-weight:900}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .tv-tag{min-height:1.75rem;font-family:var(--font-heading);letter-spacing:.1em;text-transform:uppercase;align-items:center;gap:.5rem;padding:0 .75rem;font-size:.875rem;font-weight:800;line-height:1;display:inline-flex;transform:skew(-12deg)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .tv-tag>*,.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference [dir=rtl] .tv-tag{transform:skew(12deg)}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference [dir=rtl] .tv-tag>*{transform:skew(-12deg)}
+@property --cromo-turn{syntax:"<angle>";inherits:false;initial-value:120deg}
+@keyframes guide-cromo-tier-drift{to{background-position:100%}}
+@keyframes guide-cromo-turn{to{--cromo-turn:480deg}}
+@keyframes guide-cromo-tier-sweep{0%,55%{transform:translate(-130%)}to{transform:translate(130%)}}
+@keyframes guide-live-beacon-ping{0%{opacity:.85;transform:scale(1)}75%,to{opacity:0;transform:scale(2.8)}}
+@keyframes guide-live-tag-glow{0%{box-shadow:0 0 #d91f2eb3}70%,to{box-shadow:0 0 0 7px #d91f2e00}}
+@keyframes guide-live-tag-flash{0%,to{background-color:var(--live)}50%{background-color:#ff4655}}
+@keyframes guide-live-panel-ring{0%,to{box-shadow:inset 0 0 0 2px var(--live), 0 0 0 0 #d91f2e8c}50%{box-shadow:inset 0 0 0 2px var(--live), 0 0 14px 2px #d91f2e73}}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{--medal-gold:linear-gradient(160deg, #fff3c4, #e0b64e 45%, #8a6418);--medal-silver:linear-gradient(160deg, #fff, #bfc4d0 45%, #6e7585);--medal-bronze:linear-gradient(160deg, #ffd9b8, #c27a45 45%, #6b3a1c)}
+@media (min-width:640px){
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference{--card-pad:1.5rem;--card-gap:1.5rem;--card-radius:1.5rem}
+}
+@media (prefers-reduced-motion:no-preference){
+@keyframes guide-streak-light{0%{opacity:.25;transform:scaleX(.15)}70%{opacity:1;transform:scaleX(1.06)}to{opacity:1;transform:scaleX(1)}}
+@keyframes guide-streak-sweep{0%{transform:translate(-120%)}45%,to{transform:translate(260%)}}
+}
+@media (prefers-reduced-motion:no-preference){
+@keyframes guide-slip-tick{0%{stroke:#ffffff1f}}
+}
+@media (prefers-reduced-motion:no-preference){
+@keyframes guide-flame-flicker{0%{transform:scale(1)skew(0deg)}35%{transform:scale(.94,1.09)skew(-4deg)}70%{transform:scale(1.05,.95)skew(3deg)}to{transform:scale(.97,1.06)skew(-2deg)}}
+@keyframes guide-flame-core{0%{opacity:.85;transform:scale(.88,.92)}to{opacity:1;transform:scale(1.08,1.14)}}
+@keyframes guide-flame-halo{0%,to{opacity:.7;transform:scale(.9)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes guide-ember-rise{0%{opacity:0;transform:translate(0)scale(1)}15%{opacity:1}to{transform:translate(calc(var(--x) * -.5), -220%) scale(.3);opacity:0}}
+@keyframes guide-seg-heat{0%{filter:brightness(.85)}to{filter:brightness(1.3)}}
+@keyframes guide-blaze-pulse{0%,to{box-shadow:inset 0 0 0 1px #ff4628b3,0 0 26px -8px #ff281e99}50%{box-shadow:inset 0 0 0 1px #ff6e28e6,0 0 40px -4px #ff321ed9}}
+}
+@property --guide-tw-translate-x{syntax:"*";inherits:false;initial-value:0}
+@property --guide-tw-translate-y{syntax:"*";inherits:false;initial-value:0}
+@property --guide-tw-translate-z{syntax:"*";inherits:false;initial-value:0}
+@property --guide-tw-scale-x{syntax:"*";inherits:false;initial-value:1}
+@property --guide-tw-scale-y{syntax:"*";inherits:false;initial-value:1}
+@property --guide-tw-scale-z{syntax:"*";inherits:false;initial-value:1}
+@property --guide-tw-rotate-x{syntax:"*";inherits:false}
+@property --guide-tw-rotate-y{syntax:"*";inherits:false}
+@property --guide-tw-rotate-z{syntax:"*";inherits:false}
+@property --guide-tw-skew-x{syntax:"*";inherits:false}
+@property --guide-tw-skew-y{syntax:"*";inherits:false}
+@property --guide-tw-scroll-snap-strictness{syntax:"*";inherits:false;initial-value:proximity}
+@property --guide-tw-space-y-reverse{syntax:"*";inherits:false;initial-value:0}
+@property --guide-tw-space-x-reverse{syntax:"*";inherits:false;initial-value:0}
+@property --guide-tw-divide-y-reverse{syntax:"*";inherits:false;initial-value:0}
+@property --guide-tw-border-style{syntax:"*";inherits:false;initial-value:solid}
+@property --guide-tw-gradient-position{syntax:"*";inherits:false}
+@property --guide-tw-gradient-from{syntax:"<color>";inherits:false;initial-value:#0000}
+@property --guide-tw-gradient-via{syntax:"<color>";inherits:false;initial-value:#0000}
+@property --guide-tw-gradient-to{syntax:"<color>";inherits:false;initial-value:#0000}
+@property --guide-tw-gradient-stops{syntax:"*";inherits:false}
+@property --guide-tw-gradient-via-stops{syntax:"*";inherits:false}
+@property --guide-tw-gradient-from-position{syntax:"<length-percentage>";inherits:false;initial-value:0%}
+@property --guide-tw-gradient-via-position{syntax:"<length-percentage>";inherits:false;initial-value:50%}
+@property --guide-tw-gradient-to-position{syntax:"<length-percentage>";inherits:false;initial-value:100%}
+@property --guide-tw-leading{syntax:"*";inherits:false}
+@property --guide-tw-font-weight{syntax:"*";inherits:false}
+@property --guide-tw-tracking{syntax:"*";inherits:false}
+@property --guide-tw-ordinal{syntax:"*";inherits:false}
+@property --guide-tw-slashed-zero{syntax:"*";inherits:false}
+@property --guide-tw-numeric-figure{syntax:"*";inherits:false}
+@property --guide-tw-numeric-spacing{syntax:"*";inherits:false}
+@property --guide-tw-numeric-fraction{syntax:"*";inherits:false}
+@property --guide-tw-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}
+@property --guide-tw-shadow-color{syntax:"*";inherits:false}
+@property --guide-tw-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}
+@property --guide-tw-inset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}
+@property --guide-tw-inset-shadow-color{syntax:"*";inherits:false}
+@property --guide-tw-inset-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}
+@property --guide-tw-ring-color{syntax:"*";inherits:false}
+@property --guide-tw-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}
+@property --guide-tw-inset-ring-color{syntax:"*";inherits:false}
+@property --guide-tw-inset-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}
+@property --guide-tw-ring-inset{syntax:"*";inherits:false}
+@property --guide-tw-ring-offset-width{syntax:"<length>";inherits:false;initial-value:0}
+@property --guide-tw-ring-offset-color{syntax:"*";inherits:false;initial-value:#fff}
+@property --guide-tw-ring-offset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}
+@property --guide-tw-outline-style{syntax:"*";inherits:false;initial-value:solid}
+@property --guide-tw-blur{syntax:"*";inherits:false}
+@property --guide-tw-brightness{syntax:"*";inherits:false}
+@property --guide-tw-contrast{syntax:"*";inherits:false}
+@property --guide-tw-grayscale{syntax:"*";inherits:false}
+@property --guide-tw-hue-rotate{syntax:"*";inherits:false}
+@property --guide-tw-invert{syntax:"*";inherits:false}
+@property --guide-tw-opacity{syntax:"*";inherits:false}
+@property --guide-tw-saturate{syntax:"*";inherits:false}
+@property --guide-tw-sepia{syntax:"*";inherits:false}
+@property --guide-tw-drop-shadow{syntax:"*";inherits:false}
+@property --guide-tw-drop-shadow-color{syntax:"*";inherits:false}
+@property --guide-tw-drop-shadow-alpha{syntax:"<percentage>";inherits:false;initial-value:100%}
+@property --guide-tw-drop-shadow-size{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-blur{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-brightness{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-contrast{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-grayscale{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-hue-rotate{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-invert{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-opacity{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-saturate{syntax:"*";inherits:false}
+@property --guide-tw-backdrop-sepia{syntax:"*";inherits:false}
+@property --guide-tw-duration{syntax:"*";inherits:false}
+@property --guide-tw-ease{syntax:"*";inherits:false}
+@property --guide-tw-content{syntax:"*";inherits:false;initial-value:""}
+@keyframes guide-spin{to{transform:rotate(360deg)}}
+@keyframes guide-ping{75%,to{opacity:0;transform:scale(2)}}
+@keyframes guide-pulse{50%{opacity:.5}}
+@keyframes guide-accordion-down{0%{height:0}to{height:var(--radix-accordion-content-height)}}
+@keyframes guide-accordion-up{0%{height:var(--radix-accordion-content-height)}to{height:0}}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .guide-brand-section{
+    border-top: 1px solid #ffffff1a;
+    padding-block: clamp(40px, 6vw, 80px);
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .guide-brand-section p{
+    margin-top: 12px;
+    max-width: 63ch;
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .guide-brand-section .guide-brand-links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .guide-brand-section .guide-brand-links a{
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 16px;
+    border: 1px solid #ffffff26;
+    border-radius: 8px;
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .guide-brand-section .guide-brand-links a:hover{
+    border-color: #c6f135;
+    color: #c6f135;
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .guide-brand-section .guide-brand-links a:first-child{
+    border-color: #c6f135;
+    background: #c6f135;
+    color: #161811;
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .guide-brand-section .guide-brand-links a:first-child:hover{
+    background: #d6fa69;
+}
+.opta-guide-reference.opta-guide-reference.opta-guide-reference.opta-guide-reference .guide-brand-section a:focus-visible{
+    outline: 2px solid #c6f135;
+    outline-offset: 2px;
+}
+
+.opta-guide-reference #guide-main-title {
+    white-space: nowrap;
+}
+@media (max-width: 767px) {
+    .opta-guide-reference #guide-main-title {
+        font-size: clamp(28px, 9.65vw, 52px);
+    }
+}
